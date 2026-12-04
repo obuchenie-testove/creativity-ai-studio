@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://creativityltd.eu/schemas/visual-style.schema.json",
+  "title": "Creativity LTD visual style protocol",
+  "type": "object",
+  "required": ["id","kind","version"],
+  "properties": {
+    "id": {"type":"string"},
+    "kind": {"const":"visual_style"},
+    "version": {"type":"string"},
+    "identification": {"type":"object"},
+    "color_system": {"type":"object","required":["background","text","accent"]},
+    "typography": {"type":"object"},
+    "composition": {"type":"object"},
+    "control_layer": {"type":"object","required":["keep","avoid","base_prompt","negative_prompt"]},
+    "accessibility": {"type":"object"}
+  }
+}

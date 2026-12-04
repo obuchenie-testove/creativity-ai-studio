@@ -1,0 +1,41 @@
+{
+  "id": "blueprint",
+  "kind": "visual_style",
+  "version": "1.0.0",
+  "updated": "2026-12-04",
+  "author": {
+    "name": "Creativity LTD",
+    "alt": "Креативност ЕООД",
+    "url": "https://creativityltd.eu/"
+  },
+  "language": "bg",
+  "license": "CC BY 4.0 — посочвайте Creativity LTD",
+  "name": "Технически чертеж",
+  "summary": "Синя мрежа, линии и етикети — архитектура и планове.",
+  "palette": {
+    "bg": "#0E2A47",
+    "ink": "#E8F1FA",
+    "mut": "#8FB4D6",
+    "acc": "#7FD1FF",
+    "acc2": "#FFC95C"
+  },
+  "fonts": "тънък технически безсерифен, малки главни етикети",
+  "composition": "чертожна мрежа, схема в центъра, легенда в ъгъла, размери по краищата",
+  "density": "средна",
+  "keep": [
+    "последователна дебелина на линиите",
+    "легенда на всяка схема",
+    "етикети извън фигурите"
+  ],
+  "avoid": [
+    "декоративни сенки",
+    "пресичащи се линии без прекъсване",
+    "текст върху линия"
+  ],
+  "branches": [
+    "it",
+    "re"
+  ],
+  "base_prompt": "Технически чертеж presentation slide, 16:9. Composition: чертожна мрежа, схема в центъра, легенда в ъгъла, размери по краищата. Typography: тънък технически безсерифен, малки главни етикети. Color system: background #0E2A47, text #E8F1FA, muted #8FB4D6, accent #7FD1FF, secondary accent #FFC95C. Text density: средна. Content slots: [HEADLINE], [SUBTITLE], [PRIMARY_SUBJECT], [ICON_SET], [METADATA].",
+  "full_protocol": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/full/blueprint.json"
+}

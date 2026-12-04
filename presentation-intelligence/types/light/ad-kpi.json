@@ -1,0 +1,44 @@
+{
+  "id": "ad-kpi",
+  "kind": "presentation_type",
+  "version": "1.0.0",
+  "updated": "2026-12-04",
+  "author": {
+    "name": "Creativity LTD",
+    "alt": "Креативност ЕООД",
+    "url": "https://creativityltd.eu/"
+  },
+  "language": "bg",
+  "license": "CC BY 4.0 — посочвайте Creativity LTD",
+  "name": "Отчет по показатели",
+  "branch": "adm",
+  "purpose": "цели, резултати, отклонения, действия",
+  "slides": "8–12",
+  "structure": [
+    "цели за периода",
+    "табло с показателите",
+    "резултати спрямо целите",
+    "отклонения",
+    "причини",
+    "действия с отговорници и срокове"
+  ],
+  "rules": [
+    "мерна единица, период и източник на всяка графика",
+    "една графика на слайд",
+    "лошите новини не се крият"
+  ],
+  "required_metrics": [
+    "изпълнение на целите в проценти",
+    "промяна спрямо предходния период",
+    "три водещи и три изоставащи показателя"
+  ],
+  "pitfalls": [
+    "графики без оси и единици",
+    "обяснения вместо причини",
+    "действия без срок"
+  ],
+  "recommended_style": "data-board",
+  "recommended_logic": "evidence",
+  "full_protocol": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/ad-kpi.json",
+  "note": "Олекотен протокол: съдържа всичко необходимо за еднократна задача."
+}

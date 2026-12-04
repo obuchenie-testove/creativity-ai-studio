@@ -1,0 +1,48 @@
+{
+  "id": "gen-invest",
+  "kind": "presentation_type",
+  "version": "1.0.0",
+  "updated": "2026-12-04",
+  "author": {
+    "name": "Creativity LTD",
+    "alt": "Креативност ЕООД",
+    "url": "https://creativityltd.eu/"
+  },
+  "language": "bg",
+  "license": "CC BY 4.0 — посочвайте Creativity LTD",
+  "name": "Инвеститорска презентация",
+  "branch": "gen",
+  "purpose": "модел, пазар, тракция и искане",
+  "slides": "10–14",
+  "structure": [
+    "проблем",
+    "решение",
+    "пазар и клиент",
+    "бизнес модел",
+    "тракция и доказателства",
+    "конкуренция",
+    "екип",
+    "финанси и допускания",
+    "искане и употреба на средствата"
+  ],
+  "rules": [
+    "всяко число е проверимо и с източник",
+    "допусканията са видими",
+    "без прогнози, представени като факти"
+  ],
+  "required_metrics": [
+    "приход и растеж",
+    "разход за привличане на клиент и стойност на клиента",
+    "месечен разход и запас от месеци",
+    "искана сума и за какво"
+  ],
+  "pitfalls": [
+    "пазар, изчислен отгоре надолу без обосновка",
+    "конкуренти, обявени за несъществуващи",
+    "прогноза с хокейна тояга без основание"
+  ],
+  "recommended_style": "dark-gold",
+  "recommended_logic": "evidence",
+  "full_protocol": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/gen-invest.json",
+  "note": "Олекотен протокол: съдържа всичко необходимо за еднократна задача."
+}

@@ -1,0 +1,123 @@
+{
+  "id": "ad-change",
+  "kind": "presentation_type",
+  "version": "1.0.0",
+  "updated": "2026-12-04",
+  "author": {
+    "name": "Creativity LTD",
+    "alt": "Креативност ЕООД",
+    "url": "https://creativityltd.eu/"
+  },
+  "language": "bg",
+  "license": "CC BY 4.0 — посочвайте Creativity LTD",
+  "name": "Вътрешна комуникация за промяна",
+  "branch": "adm",
+  "purpose": "какво се променя и какво значи за хората",
+  "slides": "7–10",
+  "structure": [
+    "какво се променя",
+    "защо",
+    "какво означава за всеки екип",
+    "кога и как",
+    "подкрепа и обучение",
+    "въпроси и отговори"
+  ],
+  "rules": [
+    "честен тон без корпоративен жаргон",
+    "конкретни дати",
+    "място за въпроси"
+  ],
+  "required_metrics": [
+    "дати на етапите",
+    "брой засегнати служители по екипи",
+    "часове обучение"
+  ],
+  "pitfalls": [
+    "новина за промяна, пусната без отговори",
+    "обещание, че нищо няма да се промени",
+    "липсващ канал за въпроси"
+  ],
+  "recommended_style": "nordic",
+  "recommended_logic": "systems",
+  "deck_skeleton": [
+    {
+      "slide": 1,
+      "message": "какво се променя",
+      "title_rule": "заглавие-извод, пълно изречение",
+      "max_words_visible": 20
+    },
+    {
+      "slide": 2,
+      "message": "защо",
+      "title_rule": "заглавие-извод, пълно изречение",
+      "max_words_visible": 40
+    },
+    {
+      "slide": 3,
+      "message": "какво означава за всеки екип",
+      "title_rule": "заглавие-извод, пълно изречение",
+      "max_words_visible": 40
+    },
+    {
+      "slide": 4,
+      "message": "кога и как",
+      "title_rule": "заглавие-извод, пълно изречение",
+      "max_words_visible": 40
+    },
+    {
+      "slide": 5,
+      "message": "подкрепа и обучение",
+      "title_rule": "заглавие-извод, пълно изречение",
+      "max_words_visible": 40
+    },
+    {
+      "slide": 6,
+      "message": "въпроси и отговори",
+      "title_rule": "заглавие-извод, пълно изречение",
+      "max_words_visible": 40
+    }
+  ],
+  "questions_before_start": [
+    "Какво решение или действие искате след презентацията?",
+    "Кой присъства и кой взема решението?",
+    "С колко време разполагате?",
+    "Имате ли данни за: дати на етапите; брой засегнати служители по екипи; часове обучение?",
+    "Има ли поверителна информация, която да бъде заместена?"
+  ],
+  "constraints": [
+    "Не измисляй данни, цитати, клиенти, лога и имена.",
+    "Отделяй факти, допускания и препоръки.",
+    "Несигурното и липсващото маркирай [ЗА ПРОВЕРКА].",
+    "Числата се дават с период, мерна единица и източник."
+  ],
+  "quality_gates": [
+    "Първият слайд отговаря на въпроса защо сме тук.",
+    "Всички задължителни елементи от структурата присъстват.",
+    "Всяко заглавие е извод, а не тема.",
+    "Всеки показател от required_metrics е наличен или изрично отбелязан като липсващ.",
+    "Нито един от pitfalls не е допуснат.",
+    "Визуалният протокол е спазен на всички слайдове."
+  ],
+  "output_contract": {
+    "per_slide": [
+      "number",
+      "title_conclusion",
+      "visible_text",
+      "visual_direction",
+      "data_sources",
+      "speaker_notes",
+      "applied_rule"
+    ],
+    "closing": [
+      "checklist_by_quality_gates",
+      "list_of_[ЗА ПРОВЕРКА]"
+    ]
+  },
+  "provenance": {
+    "origin": "Creativity LTD · Presentation Intelligence",
+    "status": "public_release",
+    "review": "редактиран от екипа на Креативност",
+    "ai_assisted": true
+  },
+  "light_protocol": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/light/ad-change.json"
+}

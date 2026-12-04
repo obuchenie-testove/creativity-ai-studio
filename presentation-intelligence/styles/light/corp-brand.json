@@ -1,0 +1,41 @@
+{
+  "id": "corp-brand",
+  "kind": "visual_style",
+  "version": "1.0.0",
+  "updated": "2026-12-04",
+  "author": {
+    "name": "Creativity LTD",
+    "alt": "Креативност ЕООД",
+    "url": "https://creativityltd.eu/"
+  },
+  "language": "bg",
+  "license": "CC BY 4.0 — посочвайте Creativity LTD",
+  "name": "Марка Creativity LTD",
+  "summary": "Тъмносиньо, бронз и злато, спокоен редакционен тон.",
+  "palette": {
+    "bg": "#FFFFFF",
+    "ink": "#0B153B",
+    "mut": "#52658B",
+    "acc": "#B77731",
+    "acc2": "#9A521D"
+  },
+  "fonts": "серифно заглавие (Georgia) + чист безсерифен текст",
+  "composition": "заглавие-извод горе, едно голямо съдържание отдолу, тънки линии и много въздух",
+  "density": "ниска–средна",
+  "keep": [
+    "едно съдържание на слайд",
+    "тънка линия под заглавието",
+    "бронзов акцент само на едно място"
+  ],
+  "avoid": [
+    "градиенти",
+    "сенки под текста",
+    "повече от два шрифта"
+  ],
+  "branches": [
+    "adm",
+    "gen"
+  ],
+  "base_prompt": "Марка Creativity LTD presentation slide, 16:9. Composition: заглавие-извод горе, едно голямо съдържание отдолу, тънки линии и много въздух. Typography: серифно заглавие (Georgia) + чист безсерифен текст. Color system: background #FFFFFF, text #0B153B, muted #52658B, accent #B77731, secondary accent #9A521D. Text density: ниска–средна. Content slots: [HEADLINE], [SUBTITLE], [PRIMARY_SUBJECT], [ICON_SET], [METADATA].",
+  "full_protocol": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/full/corp-brand.json"
+}

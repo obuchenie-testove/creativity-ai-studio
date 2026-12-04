@@ -1,0 +1,43 @@
+{
+  "id": "dark-gold",
+  "kind": "visual_style",
+  "version": "1.0.0",
+  "updated": "2026-12-04",
+  "author": {
+    "name": "Creativity LTD",
+    "alt": "Креативност ЕООД",
+    "url": "https://creativityltd.eu/"
+  },
+  "language": "bg",
+  "license": "CC BY 4.0 — посочвайте Creativity LTD",
+  "name": "Тъмно злато",
+  "summary": "Премиум, авторитет, фокус — за борд и инвеститори.",
+  "palette": {
+    "bg": "#0E0E10",
+    "ink": "#F2EDE3",
+    "mut": "#9A968C",
+    "acc": "#C9A227",
+    "acc2": "#6E5A22"
+  },
+  "fonts": "класически сериф с главни букви + тънък безсерифен",
+  "composition": "контролиран прожектор, един символ или число в центъра, много тъмно пространство",
+  "density": "ниска",
+  "keep": [
+    "едно послание в светлото петно",
+    "златото само за най-важното число",
+    "дълбок черен фон"
+  ],
+  "avoid": [
+    "много текст на тъмно",
+    "ярки цветове извън златото",
+    "пълни таблици"
+  ],
+  "branches": [
+    "adm",
+    "ho",
+    "it",
+    "gen"
+  ],
+  "base_prompt": "Тъмно злато presentation slide, 16:9. Composition: контролиран прожектор, един символ или число в центъра, много тъмно пространство. Typography: класически сериф с главни букви + тънък безсерифен. Color system: background #0E0E10, text #F2EDE3, muted #9A968C, accent #C9A227, secondary accent #6E5A22. Text density: ниска. Content slots: [HEADLINE], [SUBTITLE], [PRIMARY_SUBJECT], [ICON_SET], [METADATA].",
+  "full_protocol": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/full/dark-gold.json"
+}

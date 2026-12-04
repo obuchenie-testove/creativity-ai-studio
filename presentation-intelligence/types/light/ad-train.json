@@ -1,0 +1,45 @@
+{
+  "id": "ad-train",
+  "kind": "presentation_type",
+  "version": "1.0.0",
+  "updated": "2026-12-04",
+  "author": {
+    "name": "Creativity LTD",
+    "alt": "Креативност ЕООД",
+    "url": "https://creativityltd.eu/"
+  },
+  "language": "bg",
+  "license": "CC BY 4.0 — посочвайте Creativity LTD",
+  "name": "Вътрешно обучение и онбординг",
+  "branch": "adm",
+  "purpose": "знания и умения за екипа",
+  "slides": "10–15",
+  "structure": [
+    "какво ще можем след обучението",
+    "контекст",
+    "ключови понятия, по едно на слайд",
+    "пример от нашата работа",
+    "практическа задача",
+    "често срещани грешки",
+    "обобщение и следващ ход"
+  ],
+  "rules": [
+    "едно понятие на слайд",
+    "поне една практическа задача",
+    "кратък и достъпен език"
+  ],
+  "required_metrics": [
+    "продължителност по модули",
+    "брой упражнения",
+    "начин на проверка на наученото"
+  ],
+  "pitfalls": [
+    "теория без пример от фирмата",
+    "обучение без практика",
+    "твърде много съдържание за времето"
+  ],
+  "recommended_style": "nordic",
+  "recommended_logic": "backward",
+  "full_protocol": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/ad-train.json",
+  "note": "Олекотен протокол: съдържа всичко необходимо за еднократна задача."
+}

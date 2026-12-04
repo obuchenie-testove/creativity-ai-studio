@@ -1,0 +1,104 @@
+{
+  "id": "data-board",
+  "kind": "visual_style",
+  "version": "1.0.0",
+  "updated": "2026-12-04",
+  "author": {
+    "name": "Creativity LTD",
+    "alt": "Креативност ЕООД",
+    "url": "https://creativityltd.eu/"
+  },
+  "language": "bg",
+  "license": "CC BY 4.0 — посочвайте Creativity LTD",
+  "identification": {
+    "style_id": "data-board",
+    "style_name": "Табло с данни",
+    "category": "business_presentation_design",
+    "layout_archetype": "kpi",
+    "branches": [
+      "adm",
+      "it",
+      "ho",
+      "re"
+    ]
+  },
+  "aesthetic_profile": {
+    "summary": "KPI карти и една подчертана стойност.",
+    "density": "средна–висока",
+    "emotional_tone": "професионален, подреден, без показност"
+  },
+  "color_system": {
+    "background": "#F5F7FB",
+    "text": "#243555",
+    "muted": "#7C8AA5",
+    "accent": "#1F7A8C",
+    "secondary_accent": "#C0392B",
+    "rules": [
+      "акцентът се използва веднъж на слайд",
+      "контраст на текста спрямо фона поне 4.5:1",
+      "цветът носи значение, не украсява"
+    ]
+  },
+  "typography": {
+    "system": "безсерифен с таблични цифри",
+    "scale": {
+      "title": "28–44 px",
+      "subtitle": "18–22 px",
+      "body": "16–18 px",
+      "label": "12–14 px"
+    },
+    "rules": [
+      "максимум два шрифта",
+      "еднакво подравняване на всички слайдове"
+    ]
+  },
+  "composition": {
+    "description": "четири KPI карти горе, една графика отдолу, изводът е в заглавието",
+    "grid": "12 колони, полета поне 5% от ширината",
+    "focal_rule": "един визуален център на слайд"
+  },
+  "control_layer": {
+    "keep": [
+      "мерна единица и период до всяко число",
+      "един акцентен цвят за важната стойност",
+      "червено само за отклонение"
+    ],
+    "avoid": [
+      "3D графики",
+      "повече от една графика на слайд",
+      "числа без източник"
+    ],
+    "quality_targets": [
+      "четимост от три метра",
+      "еднакъв стил на всички слайдове",
+      "съдържанието може да се смени без да се разруши стилът"
+    ],
+    "base_prompt": "Табло с данни presentation slide, 16:9. Composition: четири KPI карти горе, една графика отдолу, изводът е в заглавието. Typography: безсерифен с таблични цифри. Color system: background #F5F7FB, text #243555, muted #7C8AA5, accent #1F7A8C, secondary accent #C0392B. Text density: средна–висока. Content slots: [HEADLINE], [SUBTITLE], [PRIMARY_SUBJECT], [ICON_SET], [METADATA].",
+    "negative_prompt": "text artifacts, watermark, logos, real brand names, recognizable faces, cluttered layout, more than two typefaces, decorative noise, 3D charts, low contrast text, stretched images",
+    "content_slots": {
+      "headline": "[HEADLINE]",
+      "subtitle": "[SUBTITLE]",
+      "primary_subject": "[PRIMARY_SUBJECT]",
+      "icon_set": "[ICON_SET]",
+      "metadata": "[METADATA]"
+    }
+  },
+  "accessibility": {
+    "min_body_px": 16,
+    "contrast": "4.5:1 за текст, 3:1 за едър текст",
+    "color_blind_safe": "не разчитай само на цвят за разлика"
+  },
+  "use_cases": [
+    "adm",
+    "it",
+    "ho",
+    "re"
+  ],
+  "provenance": {
+    "origin": "Creativity LTD · Business Visual Protocols",
+    "status": "public_release",
+    "note": "Стилът описва само визуална граматика. Темата се подава по време на задачата.",
+    "ai_assisted": true
+  },
+  "light_protocol": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/light/data-board.json"
+}

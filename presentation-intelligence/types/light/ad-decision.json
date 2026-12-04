@@ -1,0 +1,45 @@
+{
+  "id": "ad-decision",
+  "kind": "presentation_type",
+  "version": "1.0.0",
+  "updated": "2026-12-04",
+  "author": {
+    "name": "Creativity LTD",
+    "alt": "Креативност ЕООД",
+    "url": "https://creativityltd.eu/"
+  },
+  "language": "bg",
+  "license": "CC BY 4.0 — посочвайте Creativity LTD",
+  "name": "Сравнение и решение",
+  "branch": "adm",
+  "purpose": "избор между доставчици, оферти или варианти",
+  "slides": "7–10",
+  "structure": [
+    "решението, което трябва да вземем",
+    "критерии и тежести",
+    "вариантите",
+    "сравнителна матрица",
+    "компромиси и рискове",
+    "препоръка",
+    "условие за преразглеждане"
+  ],
+  "rules": [
+    "всички варианти по едни и същи критерии",
+    "неизвестното остава неизвестно",
+    "фактите, допусканията и предложението са разделени"
+  ],
+  "required_metrics": [
+    "обща цена за срока на ползване",
+    "срок за въвеждане",
+    "оценка по всеки критерий"
+  ],
+  "pitfalls": [
+    "критерии, нагодени към предпочитан вариант",
+    "само цена като критерий",
+    "скрити разходи за поддръжка"
+  ],
+  "recommended_style": "consult",
+  "recommended_logic": "decision",
+  "full_protocol": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/ad-decision.json",
+  "note": "Олекотен протокол: съдържа всичко необходимо за еднократна задача."
+}

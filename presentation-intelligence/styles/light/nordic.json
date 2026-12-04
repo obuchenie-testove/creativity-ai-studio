@@ -1,0 +1,41 @@
+{
+  "id": "nordic",
+  "kind": "visual_style",
+  "version": "1.0.0",
+  "updated": "2026-12-04",
+  "author": {
+    "name": "Creativity LTD",
+    "alt": "Креативност ЕООД",
+    "url": "https://creativityltd.eu/"
+  },
+  "language": "bg",
+  "license": "CC BY 4.0 — посочвайте Creativity LTD",
+  "name": "Скандинавски корпоративен",
+  "summary": "Меки неутрални тонове, спокойствие, човешки тон.",
+  "palette": {
+    "bg": "#F7F4EF",
+    "ink": "#243555",
+    "mut": "#7E8B7A",
+    "acc": "#A3B18A",
+    "acc2": "#C8783C"
+  },
+  "fonts": "тънък модерен безсерифен",
+  "composition": "органични форми, малко елементи, снимка на хора в работа, много въздух",
+  "density": "ниска",
+  "keep": [
+    "две-три меки форми",
+    "тон на разговор, не на заповед",
+    "едно изречение на мисъл"
+  ],
+  "avoid": [
+    "корпоративен жаргон",
+    "плътни блокове текст",
+    "резки контрасти"
+  ],
+  "branches": [
+    "adm",
+    "ho"
+  ],
+  "base_prompt": "Скандинавски корпоративен presentation slide, 16:9. Composition: органични форми, малко елементи, снимка на хора в работа, много въздух. Typography: тънък модерен безсерифен. Color system: background #F7F4EF, text #243555, muted #7E8B7A, accent #A3B18A, secondary accent #C8783C. Text density: ниска. Content slots: [HEADLINE], [SUBTITLE], [PRIMARY_SUBJECT], [ICON_SET], [METADATA].",
+  "full_protocol": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/full/nordic.json"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "ad-kickoff",
+  "kind": "presentation_type",
+  "version": "1.0.0",
+  "updated": "2026-12-04",
+  "author": {
+    "name": "Creativity LTD",
+    "alt": "Креативност ЕООД",
+    "url": "https://creativityltd.eu/"
+  },
+  "language": "bg",
+  "license": "CC BY 4.0 — посочвайте Creativity LTD",
+  "name": "Стартова среща на проект",
+  "branch": "adm",
+  "purpose": "цел, обхват, роли, правила",
+  "slides": "8–10",
+  "structure": [
+    "защо правим проекта",
+    "обхват: какво влиза и какво не",
+    "роли и отговорности",
+    "график и етапи",
+    "начин на работа и комуникация",
+    "рискове",
+    "първите три стъпки"
+  ],
+  "rules": [
+    "една страница за ролите",
+    "ясно „извън обхвата“",
+    "всяка стъпка има собственик"
+  ],
+  "required_metrics": [
+    "срок и контролни точки",
+    "натоварване на участниците",
+    "бюджет и резерв"
+  ],
+  "pitfalls": [
+    "стартова среща без решение кой командва",
+    "обхват, оставен за после",
+    "твърде много участници без роля"
+  ],
+  "recommended_style": "corp-brand",
+  "recommended_logic": "backward",
+  "full_protocol": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/ad-kickoff.json",
+  "note": "Олекотен протокол: съдържа всичко необходимо за еднократна задача."
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://creativityltd.eu/schemas/presentation-type.schema.json",
+  "title": "Creativity LTD presentation type protocol",
+  "type": "object",
+  "required": ["id","kind","version","name","branch","structure","rules"],
+  "properties": {
+    "id": {"type":"string","pattern":"^[a-z]+-[a-z]+$"},
+    "kind": {"const":"presentation_type"},
+    "version": {"type":"string"},
+    "name": {"type":"string"},
+    "branch": {"enum":["it","re","ho","adm","gen"]},
+    "purpose": {"type":"string"},
+    "slides": {"type":"string"},
+    "structure": {"type":"array","items":{"type":"string"},"minItems":4},
+    "rules": {"type":"array","items":{"type":"string"},"minItems":2},
+    "required_metrics": {"type":"array","items":{"type":"string"}},
+    "pitfalls": {"type":"array","items":{"type":"string"}},
+    "recommended_style": {"type":"string"},
+    "recommended_logic": {"type":"string"},
+    "deck_skeleton": {"type":"array"},
+    "quality_gates": {"type":"array","items":{"type":"string"}}
+  }
+}

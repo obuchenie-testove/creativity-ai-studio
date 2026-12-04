@@ -1,0 +1,40 @@
+{
+  "id": "ui-product",
+  "kind": "visual_style",
+  "version": "1.0.0",
+  "updated": "2026-12-04",
+  "author": {
+    "name": "Creativity LTD",
+    "alt": "Креативност ЕООД",
+    "url": "https://creativityltd.eu/"
+  },
+  "language": "bg",
+  "license": "CC BY 4.0 — посочвайте Creativity LTD",
+  "name": "Продуктов интерфейс",
+  "summary": "Реален екран на продукта с чисти пояснения.",
+  "palette": {
+    "bg": "#FFFFFF",
+    "ink": "#111827",
+    "mut": "#6B7280",
+    "acc": "#2563EB",
+    "acc2": "#10B981"
+  },
+  "fonts": "системен безсерифен, същият като в продукта",
+  "composition": "екранът заема две трети, отстрани една мисъл и две пояснения с водещи линии",
+  "density": "ниска–средна",
+  "keep": [
+    "истински екран, не рисунка",
+    "максимум три пояснения",
+    "едно действие в кадър"
+  ],
+  "avoid": [
+    "размазани снимки на екран",
+    "стрелки във всички посоки",
+    "данни на реални клиенти"
+  ],
+  "branches": [
+    "it"
+  ],
+  "base_prompt": "Продуктов интерфейс presentation slide, 16:9. Composition: екранът заема две трети, отстрани една мисъл и две пояснения с водещи линии. Typography: системен безсерифен, същият като в продукта. Color system: background #FFFFFF, text #111827, muted #6B7280, accent #2563EB, secondary accent #10B981. Text density: ниска–средна. Content slots: [HEADLINE], [SUBTITLE], [PRIMARY_SUBJECT], [ICON_SET], [METADATA].",
+  "full_protocol": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/full/ui-product.json"
+}

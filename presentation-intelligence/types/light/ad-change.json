@@ -1,0 +1,44 @@
+{
+  "id": "ad-change",
+  "kind": "presentation_type",
+  "version": "1.0.0",
+  "updated": "2026-12-04",
+  "author": {
+    "name": "Creativity LTD",
+    "alt": "Креативност ЕООД",
+    "url": "https://creativityltd.eu/"
+  },
+  "language": "bg",
+  "license": "CC BY 4.0 — посочвайте Creativity LTD",
+  "name": "Вътрешна комуникация за промяна",
+  "branch": "adm",
+  "purpose": "какво се променя и какво значи за хората",
+  "slides": "7–10",
+  "structure": [
+    "какво се променя",
+    "защо",
+    "какво означава за всеки екип",
+    "кога и как",
+    "подкрепа и обучение",
+    "въпроси и отговори"
+  ],
+  "rules": [
+    "честен тон без корпоративен жаргон",
+    "конкретни дати",
+    "място за въпроси"
+  ],
+  "required_metrics": [
+    "дати на етапите",
+    "брой засегнати служители по екипи",
+    "часове обучение"
+  ],
+  "pitfalls": [
+    "новина за промяна, пусната без отговори",
+    "обещание, че нищо няма да се промени",
+    "липсващ канал за въпроси"
+  ],
+  "recommended_style": "nordic",
+  "recommended_logic": "systems",
+  "full_protocol": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/ad-change.json",
+  "note": "Олекотен протокол: съдържа всичко необходимо за еднократна задача."
+}
