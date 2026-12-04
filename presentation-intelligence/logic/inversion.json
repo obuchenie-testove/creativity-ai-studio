@@ -1,0 +1,21 @@
+{
+  "id": "inversion",
+  "kind": "thinking_logic",
+  "version": "1.0.0",
+  "updated": "2026-12-04",
+  "author": {
+    "name": "Creativity LTD",
+    "alt": "Креативност ЕООД",
+    "url": "https://creativityltd.eu/"
+  },
+  "language": "bg",
+  "license": "CC BY 4.0 — посочвайте Creativity LTD",
+  "name": "Инверсия",
+  "summary": "какво би провалило плана",
+  "rules": [
+    "опиши сценарий на провал",
+    "изброй причините за него",
+    "обърни ги в мерки за предотвратяване",
+    "покажи ги като контролен списък"
+  ]
+}

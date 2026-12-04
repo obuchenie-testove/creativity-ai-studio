@@ -1,0 +1,42 @@
+{
+  "id": "minimal",
+  "kind": "visual_style",
+  "version": "1.0.0",
+  "updated": "2026-12-04",
+  "author": {
+    "name": "Creativity LTD",
+    "alt": "Креативност ЕООД",
+    "url": "https://creativityltd.eu/"
+  },
+  "language": "bg",
+  "license": "CC BY 4.0 — посочвайте Creativity LTD",
+  "name": "Минимален фокус",
+  "summary": "Една дума, едно число, 70% празно пространство.",
+  "palette": {
+    "bg": "#FFFFFF",
+    "ink": "#111827",
+    "mut": "#9CA3AF",
+    "acc": "#B77731",
+    "acc2": "#111827"
+  },
+  "fonts": "много едър безсерифен, една-единствена дума",
+  "composition": "една дума или число в центъра, малък ред под него",
+  "density": "много ниска",
+  "keep": [
+    "до седем думи на слайд",
+    "еднакво положение на думата",
+    "бял фон"
+  ],
+  "avoid": [
+    "списъци",
+    "графики",
+    "две послания на слайд"
+  ],
+  "branches": [
+    "gen",
+    "it",
+    "adm"
+  ],
+  "base_prompt": "Минимален фокус presentation slide, 16:9. Composition: една дума или число в центъра, малък ред под него. Typography: много едър безсерифен, една-единствена дума. Color system: background #FFFFFF, text #111827, muted #9CA3AF, accent #B77731, secondary accent #111827. Text density: много ниска. Content slots: [HEADLINE], [SUBTITLE], [PRIMARY_SUBJECT], [ICON_SET], [METADATA].",
+  "full_protocol": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/full/minimal.json"
+}

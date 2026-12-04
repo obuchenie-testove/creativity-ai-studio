@@ -1,0 +1,41 @@
+{
+  "id": "hotel-lux",
+  "kind": "visual_style",
+  "version": "1.0.0",
+  "updated": "2026-12-04",
+  "author": {
+    "name": "Creativity LTD",
+    "alt": "Креативност ЕООД",
+    "url": "https://creativityltd.eu/"
+  },
+  "language": "bg",
+  "license": "CC BY 4.0 — посочвайте Creativity LTD",
+  "name": "Премиум хотел",
+  "summary": "Слонова кост и злато, списъчна елегантност.",
+  "palette": {
+    "bg": "#F7F3EC",
+    "ink": "#1D1B17",
+    "mut": "#8C8578",
+    "acc": "#B08D3F",
+    "acc2": "#2C3B35"
+  },
+  "fonts": "висок сериф за заглавия, тънък безсерифен за детайлите",
+  "composition": "асиметрична композиция, едър кадър вдясно, кратък лид вляво, златна линия",
+  "density": "ниска",
+  "keep": [
+    "едно обещание на слайд",
+    "злато само за разделителите",
+    "широки полета"
+  ],
+  "avoid": [
+    "много шрифтови размери",
+    "плътен фон под текста",
+    "стокови снимки с усмихнати модели"
+  ],
+  "branches": [
+    "ho",
+    "re"
+  ],
+  "base_prompt": "Премиум хотел presentation slide, 16:9. Composition: асиметрична композиция, едър кадър вдясно, кратък лид вляво, златна линия. Typography: висок сериф за заглавия, тънък безсерифен за детайлите. Color system: background #F7F3EC, text #1D1B17, muted #8C8578, accent #B08D3F, secondary accent #2C3B35. Text density: ниска. Content slots: [HEADLINE], [SUBTITLE], [PRIMARY_SUBJECT], [ICON_SET], [METADATA].",
+  "full_protocol": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/full/hotel-lux.json"
+}

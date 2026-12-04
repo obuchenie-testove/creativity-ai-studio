@@ -1,0 +1,44 @@
+{
+  "id": "gen-case",
+  "kind": "presentation_type",
+  "version": "1.0.0",
+  "updated": "2026-12-04",
+  "author": {
+    "name": "Creativity LTD",
+    "alt": "Креативност ЕООД",
+    "url": "https://creativityltd.eu/"
+  },
+  "language": "bg",
+  "license": "CC BY 4.0 — посочвайте Creativity LTD",
+  "name": "Клиентски казус",
+  "branch": "gen",
+  "purpose": "предизвикателство, подход, измерен резултат",
+  "slides": "7–9",
+  "structure": [
+    "контекст на клиента",
+    "предизвикателството",
+    "нашият подход",
+    "резултатът с числа",
+    "какво научихме",
+    "как това важи за вас"
+  ],
+  "rules": [
+    "резултатите са измерени, не предполагаеми",
+    "разрешение от клиента за име и данни",
+    "без поверителна информация"
+  ],
+  "required_metrics": [
+    "изходно и крайно състояние",
+    "период на измерване",
+    "ефект в проценти и в абсолютна стойност"
+  ],
+  "pitfalls": [
+    "казус без разрешение",
+    "резултат без изходна точка",
+    "разказ само за успеха"
+  ],
+  "recommended_style": "archi-photo",
+  "recommended_logic": "evidence",
+  "full_protocol": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/gen-case.json",
+  "note": "Олекотен протокол: съдържа всичко необходимо за еднократна задача."
+}

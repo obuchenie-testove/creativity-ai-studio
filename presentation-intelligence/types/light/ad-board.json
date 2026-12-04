@@ -1,0 +1,44 @@
+{
+  "id": "ad-board",
+  "kind": "presentation_type",
+  "version": "1.0.0",
+  "updated": "2026-12-04",
+  "author": {
+    "name": "Creativity LTD",
+    "alt": "Креативност ЕООД",
+    "url": "https://creativityltd.eu/"
+  },
+  "language": "bg",
+  "license": "CC BY 4.0 — посочвайте Creativity LTD",
+  "name": "Доклад пред ръководство",
+  "branch": "adm",
+  "purpose": "решение, което искате от борда или управителя",
+  "slides": "8–12",
+  "structure": [
+    "решението, което искаме, в едно изречение",
+    "защо сега",
+    "три ключови факта или числа",
+    "варианти и препоръка",
+    "рискове и управление",
+    "искане и следващи стъпки с отговорници"
+  ],
+  "rules": [
+    "първият слайд казва какво решение се очаква",
+    "всяко заглавие е извод",
+    "до три числа на слайд с период и източник"
+  ],
+  "required_metrics": [
+    "ефект върху приходи или разходи",
+    "срок за изпълнение",
+    "нужен ресурс в хора и пари"
+  ],
+  "pitfalls": [
+    "доклад за свършена работа вместо искане за решение",
+    "подробности преди извода",
+    "варианти без препоръка"
+  ],
+  "recommended_style": "consult",
+  "recommended_logic": "pyramid",
+  "full_protocol": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/ad-board.json",
+  "note": "Олекотен протокол: съдържа всичко необходимо за еднократна задача."
+}

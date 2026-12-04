@@ -1,0 +1,40 @@
+{
+  "id": "hotel-warm",
+  "kind": "visual_style",
+  "version": "1.0.0",
+  "updated": "2026-12-04",
+  "author": {
+    "name": "Creativity LTD",
+    "alt": "Креативност ЕООД",
+    "url": "https://creativityltd.eu/"
+  },
+  "language": "bg",
+  "license": "CC BY 4.0 — посочвайте Creativity LTD",
+  "name": "Топъл хотелиерски",
+  "summary": "Топли тонове, гостоприемство, човешко присъствие.",
+  "palette": {
+    "bg": "#FBF6EF",
+    "ink": "#3A2E26",
+    "mut": "#8A7968",
+    "acc": "#C8783C",
+    "acc2": "#4E6E5D"
+  },
+  "fonts": "мек хуманистичен сериф + заоблен безсерифен",
+  "composition": "снимка с топла светлина, заоблен панел с текста, малки икони за удобствата",
+  "density": "ниска–средна",
+  "keep": [
+    "човек или следа от човек в кадъра",
+    "до пет икони за удобства",
+    "топла светлина във всички кадри"
+  ],
+  "avoid": [
+    "празни стаи без живот",
+    "студено синьо",
+    "дълги списъци с екстри"
+  ],
+  "branches": [
+    "ho"
+  ],
+  "base_prompt": "Топъл хотелиерски presentation slide, 16:9. Composition: снимка с топла светлина, заоблен панел с текста, малки икони за удобствата. Typography: мек хуманистичен сериф + заоблен безсерифен. Color system: background #FBF6EF, text #3A2E26, muted #8A7968, accent #C8783C, secondary accent #4E6E5D. Text density: ниска–средна. Content slots: [HEADLINE], [SUBTITLE], [PRIMARY_SUBJECT], [ICON_SET], [METADATA].",
+  "full_protocol": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/full/hotel-warm.json"
+}

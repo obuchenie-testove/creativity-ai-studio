@@ -1,0 +1,42 @@
+{
+  "id": "consult",
+  "kind": "visual_style",
+  "version": "1.0.0",
+  "updated": "2026-12-04",
+  "author": {
+    "name": "Creativity LTD",
+    "alt": "Креативност ЕООД",
+    "url": "https://creativityltd.eu/"
+  },
+  "language": "bg",
+  "license": "CC BY 4.0 — посочвайте Creativity LTD",
+  "name": "Консултантски",
+  "summary": "Заглавие-извод и три карти или една графика.",
+  "palette": {
+    "bg": "#FFFFFF",
+    "ink": "#0B153B",
+    "mut": "#5B6B82",
+    "acc": "#1F7A8C",
+    "acc2": "#C9A227"
+  },
+  "fonts": "сериф за заглавия, безсерифен за текста",
+  "composition": "заглавие-извод на два реда, отдолу три равни карти или една графика, източник долу вдясно",
+  "density": "средна",
+  "keep": [
+    "заглавието е цяло изречение-извод",
+    "три равни блока",
+    "източник на всеки слайд с данни"
+  ],
+  "avoid": [
+    "икони без значение",
+    "четвърта карта",
+    "дълги абзаци в картите"
+  ],
+  "branches": [
+    "adm",
+    "it",
+    "re"
+  ],
+  "base_prompt": "Консултантски presentation slide, 16:9. Composition: заглавие-извод на два реда, отдолу три равни карти или една графика, източник долу вдясно. Typography: сериф за заглавия, безсерифен за текста. Color system: background #FFFFFF, text #0B153B, muted #5B6B82, accent #1F7A8C, secondary accent #C9A227. Text density: средна. Content slots: [HEADLINE], [SUBTITLE], [PRIMARY_SUBJECT], [ICON_SET], [METADATA].",
+  "full_protocol": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/full/consult.json"
+}

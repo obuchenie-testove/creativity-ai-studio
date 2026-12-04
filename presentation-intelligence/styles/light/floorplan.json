@@ -1,0 +1,40 @@
+{
+  "id": "floorplan",
+  "kind": "visual_style",
+  "version": "1.0.0",
+  "updated": "2026-12-04",
+  "author": {
+    "name": "Creativity LTD",
+    "alt": "Креативност ЕООД",
+    "url": "https://creativityltd.eu/"
+  },
+  "language": "bg",
+  "license": "CC BY 4.0 — посочвайте Creativity LTD",
+  "name": "План и спецификация",
+  "summary": "Разпределение, квадратура и етапи — точно и четимо.",
+  "palette": {
+    "bg": "#FBFAF7",
+    "ink": "#2A2A28",
+    "mut": "#8A8A84",
+    "acc": "#C25E2A",
+    "acc2": "#3C7A6B"
+  },
+  "fonts": "безсерифен с таблични цифри за площи",
+  "composition": "планът в центъра, таблица с площи отстрани, север и мащаб в ъгъла",
+  "density": "средна",
+  "keep": [
+    "мащаб и посока север",
+    "площите в таблица, не върху плана",
+    "един акцент за показваното помещение"
+  ],
+  "avoid": [
+    "планове без мащаб",
+    "твърде много щриховки",
+    "площи без мерна единица"
+  ],
+  "branches": [
+    "re"
+  ],
+  "base_prompt": "План и спецификация presentation slide, 16:9. Composition: планът в центъра, таблица с площи отстрани, север и мащаб в ъгъла. Typography: безсерифен с таблични цифри за площи. Color system: background #FBFAF7, text #2A2A28, muted #8A8A84, accent #C25E2A, secondary accent #3C7A6B. Text density: средна. Content slots: [HEADLINE], [SUBTITLE], [PRIMARY_SUBJECT], [ICON_SET], [METADATA].",
+  "full_protocol": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/full/floorplan.json"
+}

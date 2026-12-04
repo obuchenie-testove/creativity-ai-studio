@@ -1,0 +1,42 @@
+{
+  "id": "local-heritage",
+  "kind": "visual_style",
+  "version": "1.0.0",
+  "updated": "2026-12-04",
+  "author": {
+    "name": "Creativity LTD",
+    "alt": "Креативност ЕООД",
+    "url": "https://creativityltd.eu/"
+  },
+  "language": "bg",
+  "license": "CC BY 4.0 — посочвайте Creativity LTD",
+  "name": "Локален характер",
+  "summary": "Хартия, печати и местни детайли — автентичност.",
+  "palette": {
+    "bg": "#F3EADA",
+    "ink": "#39312A",
+    "mut": "#8B7B68",
+    "acc": "#A8432E",
+    "acc2": "#4B6B4A"
+  },
+  "fonts": "ръчен акцент за подзаглавия + класически текстов шрифт",
+  "composition": "слоеве хартия, малки кадри като залепени, печат или знак в ъгъла",
+  "density": "средна",
+  "keep": [
+    "истински местни детайли",
+    "до три залепени елемента",
+    "еднаква хартиена текстура"
+  ],
+  "avoid": [
+    "фалшива носталгия",
+    "изкуствено състаряване на снимки",
+    "повече от един печат"
+  ],
+  "branches": [
+    "ho",
+    "re",
+    "gen"
+  ],
+  "base_prompt": "Локален характер presentation slide, 16:9. Composition: слоеве хартия, малки кадри като залепени, печат или знак в ъгъла. Typography: ръчен акцент за подзаглавия + класически текстов шрифт. Color system: background #F3EADA, text #39312A, muted #8B7B68, accent #A8432E, secondary accent #4B6B4A. Text density: средна. Content slots: [HEADLINE], [SUBTITLE], [PRIMARY_SUBJECT], [ICON_SET], [METADATA].",
+  "full_protocol": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/full/local-heritage.json"
+}

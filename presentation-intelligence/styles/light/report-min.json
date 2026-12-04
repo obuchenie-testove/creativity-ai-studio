@@ -1,0 +1,41 @@
+{
+  "id": "report-min",
+  "kind": "visual_style",
+  "version": "1.0.0",
+  "updated": "2026-12-04",
+  "author": {
+    "name": "Creativity LTD",
+    "alt": "Креативност ЕООД",
+    "url": "https://creativityltd.eu/"
+  },
+  "language": "bg",
+  "license": "CC BY 4.0 — посочвайте Creativity LTD",
+  "name": "Документален минимум",
+  "summary": "Черно на бяло, съвършени таблици — за одит и отчет.",
+  "palette": {
+    "bg": "#FFFFFF",
+    "ink": "#111111",
+    "mut": "#666666",
+    "acc": "#1C4E9A",
+    "acc2": "#B00020"
+  },
+  "fonts": "един безсерифен шрифт в три размера",
+  "composition": "заглавие, тънка линия, текст в една колона или таблица, номер на страница",
+  "density": "висока",
+  "keep": [
+    "подравнени десетични числа",
+    "еднакви полета на всяка страница",
+    "подзаглавия, които казват извода"
+  ],
+  "avoid": [
+    "цветни фонове",
+    "икони",
+    "подчертаване вместо получер шрифт"
+  ],
+  "branches": [
+    "adm",
+    "it"
+  ],
+  "base_prompt": "Документален минимум presentation slide, 16:9. Composition: заглавие, тънка линия, текст в една колона или таблица, номер на страница. Typography: един безсерифен шрифт в три размера. Color system: background #FFFFFF, text #111111, muted #666666, accent #1C4E9A, secondary accent #B00020. Text density: висока. Content slots: [HEADLINE], [SUBTITLE], [PRIMARY_SUBJECT], [ICON_SET], [METADATA].",
+  "full_protocol": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/full/report-min.json"
+}

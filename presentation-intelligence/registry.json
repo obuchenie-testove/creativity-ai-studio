@@ -1,0 +1,628 @@
+{
+  "id": "creativity-presentation-intelligence",
+  "kind": "registry",
+  "version": "1.0.0",
+  "updated": "2026-12-04",
+  "author": {
+    "name": "Creativity LTD",
+    "alt": "Креативност ЕООД",
+    "url": "https://creativityltd.eu/"
+  },
+  "language": "bg",
+  "license": "CC BY 4.0 — посочвайте Creativity LTD",
+  "title": "Creativity LTD · Presentation Intelligence",
+  "base_url": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence",
+  "page": "https://github.com/obuchenie-testove/creativity-ai-studio/tree/main/presentation-intelligence",
+  "counts": {
+    "branches": 5,
+    "types": 36,
+    "styles": 17,
+    "logic": 10,
+    "lenses": 14,
+    "outputs": 8
+  },
+  "loading_modes": {
+    "light": "Олекотен протокол — вгражда се директно в промпта. Работи и без достъп до интернет.",
+    "full": "Разширен протокол — AI системата го изтегля от GitHub по адрес."
+  },
+  "branches": [
+    {
+      "id": "it",
+      "n": "ИТ и технологии",
+      "d": "софтуер, внедряване, архитектура, сигурност"
+    },
+    {
+      "id": "re",
+      "n": "Недвижими имоти",
+      "d": "сгради, инвестиции, брокерство, управление"
+    },
+    {
+      "id": "ho",
+      "n": "Хотелиерство",
+      "d": "хотели, MICE, приходи, обслужване"
+    },
+    {
+      "id": "adm",
+      "n": "Администрация и управление",
+      "d": "ръководство, отчети, стратегия, проекти"
+    },
+    {
+      "id": "gen",
+      "n": "Общи бизнес формати",
+      "d": "продажби, казуси, инвеститори, конференции"
+    }
+  ],
+  "types": [
+    {
+      "id": "it-demo",
+      "name": "Демонстрация на софтуерен продукт",
+      "branch": "it",
+      "style": "ui-product",
+      "logic": "backward",
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/light/it-demo.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/it-demo.json"
+    },
+    {
+      "id": "it-arch",
+      "name": "Техническа архитектура пред нетехническо ръководство",
+      "branch": "it",
+      "style": "blueprint",
+      "logic": "systems",
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/light/it-arch.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/it-arch.json"
+    },
+    {
+      "id": "it-offer",
+      "name": "Оферта по техническо задание",
+      "branch": "it",
+      "style": "consult",
+      "logic": "decision",
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/light/it-offer.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/it-offer.json"
+    },
+    {
+      "id": "it-post",
+      "name": "Анализ на инцидент",
+      "branch": "it",
+      "style": "report-min",
+      "logic": "evidence",
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/light/it-post.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/it-post.json"
+    },
+    {
+      "id": "it-road",
+      "name": "Продуктова пътна карта",
+      "branch": "it",
+      "style": "swiss",
+      "logic": "backward",
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/light/it-road.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/it-road.json"
+    },
+    {
+      "id": "it-ai",
+      "name": "Внедряване на AI в работен процес",
+      "branch": "it",
+      "style": "tech-dark",
+      "logic": "firstp",
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/light/it-ai.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/it-ai.json"
+    },
+    {
+      "id": "it-sec",
+      "name": "Киберсигурност пред ръководство",
+      "branch": "it",
+      "style": "dark-gold",
+      "logic": "inversion",
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/light/it-sec.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/it-sec.json"
+    },
+    {
+      "id": "it-migr",
+      "name": "Миграция или подмяна на система",
+      "branch": "it",
+      "style": "blueprint",
+      "logic": "problem",
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/light/it-migr.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/it-migr.json"
+    },
+    {
+      "id": "re-build",
+      "name": "Жилищна сграда пред купувачи",
+      "branch": "re",
+      "style": "archi-photo",
+      "logic": "story",
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/light/re-build.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/re-build.json"
+    },
+    {
+      "id": "re-inv",
+      "name": "Инвестиционен проект пред инвеститор",
+      "branch": "re",
+      "style": "estate-lux",
+      "logic": "evidence",
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/light/re-inv.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/re-inv.json"
+    },
+    {
+      "id": "re-list",
+      "name": "Представяне на конкретен имот",
+      "branch": "re",
+      "style": "estate-lux",
+      "logic": "peak",
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/light/re-list.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/re-list.json"
+    },
+    {
+      "id": "re-owner",
+      "name": "Пред собственик: защо да работи с нас",
+      "branch": "re",
+      "style": "consult",
+      "logic": "problem",
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/light/re-owner.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/re-owner.json"
+    },
+    {
+      "id": "re-perm",
+      "name": "Пред институция или общност",
+      "branch": "re",
+      "style": "blueprint",
+      "logic": "evidence",
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/light/re-perm.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/re-perm.json"
+    },
+    {
+      "id": "re-yield",
+      "name": "Доходност и управление на имот",
+      "branch": "re",
+      "style": "data-board",
+      "logic": "decision",
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/light/re-yield.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/re-yield.json"
+    },
+    {
+      "id": "re-stage",
+      "name": "Етап на строителство",
+      "branch": "re",
+      "style": "floorplan",
+      "logic": "backward",
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/light/re-stage.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/re-stage.json"
+    },
+    {
+      "id": "re-area",
+      "name": "Представяне на район или квартал",
+      "branch": "re",
+      "style": "local-heritage",
+      "logic": "story",
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/light/re-area.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/re-area.json"
+    },
+    {
+      "id": "ho-ota",
+      "name": "Пред туроператор или платформа",
+      "branch": "ho",
+      "style": "hotel-warm",
+      "logic": "evidence",
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/light/ho-ota.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/ho-ota.json"
+    },
+    {
+      "id": "ho-mice",
+      "name": "MICE и корпоративни събития",
+      "branch": "ho",
+      "style": "hotel-lux",
+      "logic": "backward",
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/light/ho-mice.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/ho-mice.json"
+    },
+    {
+      "id": "ho-rev",
+      "name": "Сезонна стратегия и цени",
+      "branch": "ho",
+      "style": "data-board",
+      "logic": "decision",
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/light/ho-rev.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/ho-rev.json"
+    },
+    {
+      "id": "ho-small",
+      "name": "Малък семеен хотел: профил и отличие",
+      "branch": "ho",
+      "style": "local-heritage",
+      "logic": "story",
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/light/ho-small.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/ho-small.json"
+    },
+    {
+      "id": "ho-reno",
+      "name": "Обновяване пред собственик",
+      "branch": "ho",
+      "style": "archi-photo",
+      "logic": "decision",
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/light/ho-reno.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/ho-reno.json"
+    },
+    {
+      "id": "ho-staff",
+      "name": "Стандарти за обслужване",
+      "branch": "ho",
+      "style": "nordic",
+      "logic": "backward",
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/light/ho-staff.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/ho-staff.json"
+    },
+    {
+      "id": "ho-bank",
+      "name": "Хотелски проект пред банка или инвеститор",
+      "branch": "ho",
+      "style": "dark-gold",
+      "logic": "evidence",
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/light/ho-bank.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/ho-bank.json"
+    },
+    {
+      "id": "ho-guest",
+      "name": "Преживяването на госта",
+      "branch": "ho",
+      "style": "hotel-warm",
+      "logic": "story",
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/light/ho-guest.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/ho-guest.json"
+    },
+    {
+      "id": "ad-board",
+      "name": "Доклад пред ръководство",
+      "branch": "adm",
+      "style": "consult",
+      "logic": "pyramid",
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/light/ad-board.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/ad-board.json"
+    },
+    {
+      "id": "ad-kpi",
+      "name": "Отчет по показатели",
+      "branch": "adm",
+      "style": "data-board",
+      "logic": "evidence",
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/light/ad-kpi.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/ad-kpi.json"
+    },
+    {
+      "id": "ad-strategy",
+      "name": "Стратегия и приоритети",
+      "branch": "adm",
+      "style": "swiss",
+      "logic": "systems",
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/light/ad-strategy.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/ad-strategy.json"
+    },
+    {
+      "id": "ad-decision",
+      "name": "Сравнение и решение",
+      "branch": "adm",
+      "style": "consult",
+      "logic": "decision",
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/light/ad-decision.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/ad-decision.json"
+    },
+    {
+      "id": "ad-proposal",
+      "name": "Проектно предложение",
+      "branch": "adm",
+      "style": "corp-brand",
+      "logic": "backward",
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/light/ad-proposal.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/ad-proposal.json"
+    },
+    {
+      "id": "ad-kickoff",
+      "name": "Стартова среща на проект",
+      "branch": "adm",
+      "style": "corp-brand",
+      "logic": "backward",
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/light/ad-kickoff.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/ad-kickoff.json"
+    },
+    {
+      "id": "ad-change",
+      "name": "Вътрешна комуникация за промяна",
+      "branch": "adm",
+      "style": "nordic",
+      "logic": "systems",
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/light/ad-change.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/ad-change.json"
+    },
+    {
+      "id": "ad-train",
+      "name": "Вътрешно обучение и онбординг",
+      "branch": "adm",
+      "style": "nordic",
+      "logic": "backward",
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/light/ad-train.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/ad-train.json"
+    },
+    {
+      "id": "gen-sales",
+      "name": "Продажбена оферта",
+      "branch": "gen",
+      "style": "corp-brand",
+      "logic": "problem",
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/light/gen-sales.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/gen-sales.json"
+    },
+    {
+      "id": "gen-case",
+      "name": "Клиентски казус",
+      "branch": "gen",
+      "style": "archi-photo",
+      "logic": "evidence",
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/light/gen-case.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/gen-case.json"
+    },
+    {
+      "id": "gen-keynote",
+      "name": "Конференция и ключово слово",
+      "branch": "gen",
+      "style": "minimal",
+      "logic": "peak",
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/light/gen-keynote.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/gen-keynote.json"
+    },
+    {
+      "id": "gen-invest",
+      "name": "Инвеститорска презентация",
+      "branch": "gen",
+      "style": "dark-gold",
+      "logic": "evidence",
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/light/gen-invest.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/gen-invest.json"
+    }
+  ],
+  "styles": [
+    {
+      "id": "corp-brand",
+      "name": "Марка Creativity LTD",
+      "layout": "editorial",
+      "branches": [
+        "adm",
+        "gen"
+      ],
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/light/corp-brand.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/full/corp-brand.json"
+    },
+    {
+      "id": "consult",
+      "name": "Консултантски",
+      "layout": "cards3",
+      "branches": [
+        "adm",
+        "it",
+        "re"
+      ],
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/light/consult.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/full/consult.json"
+    },
+    {
+      "id": "swiss",
+      "name": "Швейцарска решетка",
+      "layout": "gridbig",
+      "branches": [
+        "adm",
+        "it",
+        "gen"
+      ],
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/light/swiss.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/full/swiss.json"
+    },
+    {
+      "id": "dark-gold",
+      "name": "Тъмно злато",
+      "layout": "spotlight",
+      "branches": [
+        "adm",
+        "ho",
+        "it",
+        "gen"
+      ],
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/light/dark-gold.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/full/dark-gold.json"
+    },
+    {
+      "id": "data-board",
+      "name": "Табло с данни",
+      "layout": "kpi",
+      "branches": [
+        "adm",
+        "it",
+        "ho",
+        "re"
+      ],
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/light/data-board.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/full/data-board.json"
+    },
+    {
+      "id": "tech-dark",
+      "name": "Тъмен технологичен",
+      "layout": "darknet",
+      "branches": [
+        "it"
+      ],
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/light/tech-dark.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/full/tech-dark.json"
+    },
+    {
+      "id": "ui-product",
+      "name": "Продуктов интерфейс",
+      "layout": "device",
+      "branches": [
+        "it"
+      ],
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/light/ui-product.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/full/ui-product.json"
+    },
+    {
+      "id": "blueprint",
+      "name": "Технически чертеж",
+      "layout": "blueprint",
+      "branches": [
+        "it",
+        "re"
+      ],
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/light/blueprint.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/full/blueprint.json"
+    },
+    {
+      "id": "archi-photo",
+      "name": "Архитектурна фотография",
+      "layout": "photopanel",
+      "branches": [
+        "re",
+        "ho",
+        "gen"
+      ],
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/light/archi-photo.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/full/archi-photo.json"
+    },
+    {
+      "id": "floorplan",
+      "name": "План и спецификация",
+      "layout": "plan",
+      "branches": [
+        "re"
+      ],
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/light/floorplan.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/full/floorplan.json"
+    },
+    {
+      "id": "estate-lux",
+      "name": "Луксозен имот",
+      "layout": "luxphoto",
+      "branches": [
+        "re",
+        "ho"
+      ],
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/light/estate-lux.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/full/estate-lux.json"
+    },
+    {
+      "id": "hotel-warm",
+      "name": "Топъл хотелиерски",
+      "layout": "warmphoto",
+      "branches": [
+        "ho"
+      ],
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/light/hotel-warm.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/full/hotel-warm.json"
+    },
+    {
+      "id": "hotel-lux",
+      "name": "Премиум хотел",
+      "layout": "goldeditorial",
+      "branches": [
+        "ho",
+        "re"
+      ],
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/light/hotel-lux.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/full/hotel-lux.json"
+    },
+    {
+      "id": "local-heritage",
+      "name": "Локален характер",
+      "layout": "collage",
+      "branches": [
+        "ho",
+        "re",
+        "gen"
+      ],
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/light/local-heritage.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/full/local-heritage.json"
+    },
+    {
+      "id": "report-min",
+      "name": "Документален минимум",
+      "layout": "memo",
+      "branches": [
+        "adm",
+        "it"
+      ],
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/light/report-min.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/full/report-min.json"
+    },
+    {
+      "id": "nordic",
+      "name": "Скандинавски корпоративен",
+      "layout": "organic",
+      "branches": [
+        "adm",
+        "ho"
+      ],
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/light/nordic.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/full/nordic.json"
+    },
+    {
+      "id": "minimal",
+      "name": "Минимален фокус",
+      "layout": "bigword",
+      "branches": [
+        "gen",
+        "it",
+        "adm"
+      ],
+      "light": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/light/minimal.json",
+      "full": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/full/minimal.json"
+    }
+  ],
+  "logic": [
+    {
+      "id": "pyramid",
+      "name": "Отговорът първо",
+      "url": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/logic/pyramid.json"
+    },
+    {
+      "id": "backward",
+      "name": "От резултата назад",
+      "url": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/logic/backward.json"
+    },
+    {
+      "id": "evidence",
+      "name": "Твърдение и доказателство",
+      "url": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/logic/evidence.json"
+    },
+    {
+      "id": "problem",
+      "name": "Проблем, решение, проверка",
+      "url": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/logic/problem.json"
+    },
+    {
+      "id": "decision",
+      "name": "Сравнение и решение",
+      "url": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/logic/decision.json"
+    },
+    {
+      "id": "firstp",
+      "name": "Първи принципи",
+      "url": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/logic/firstp.json"
+    },
+    {
+      "id": "systems",
+      "name": "Системно мислене",
+      "url": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/logic/systems.json"
+    },
+    {
+      "id": "inversion",
+      "name": "Инверсия",
+      "url": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/logic/inversion.json"
+    },
+    {
+      "id": "story",
+      "name": "Трансформация",
+      "url": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/logic/story.json"
+    },
+    {
+      "id": "peak",
+      "name": "Връх и край",
+      "url": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/logic/peak.json"
+    }
+  ],
+  "lenses_url": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/lenses.json"
+}

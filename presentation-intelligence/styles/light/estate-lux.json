@@ -1,0 +1,41 @@
+{
+  "id": "estate-lux",
+  "kind": "visual_style",
+  "version": "1.0.0",
+  "updated": "2026-12-04",
+  "author": {
+    "name": "Creativity LTD",
+    "alt": "Креативност ЕООД",
+    "url": "https://creativityltd.eu/"
+  },
+  "language": "bg",
+  "license": "CC BY 4.0 — посочвайте Creativity LTD",
+  "name": "Луксозен имот",
+  "summary": "Голям кадър, тънка типография, много тишина.",
+  "palette": {
+    "bg": "#17181A",
+    "ink": "#F5F1EA",
+    "mut": "#A9A49B",
+    "acc": "#C8A96A",
+    "acc2": "#6F7D74"
+  },
+  "fonts": "тънък сериф с разредка за заглавия",
+  "composition": "кадър на цял слайд, кратко заглавие в долната трета, тънка златна линия",
+  "density": "много ниска",
+  "keep": [
+    "до осем думи на слайд",
+    "еднакво място на заглавието",
+    "тъмна подложка под текста"
+  ],
+  "avoid": [
+    "цени с едър шрифт върху кадъра",
+    "повече от един акцент",
+    "пълни спецификации"
+  ],
+  "branches": [
+    "re",
+    "ho"
+  ],
+  "base_prompt": "Луксозен имот presentation slide, 16:9. Composition: кадър на цял слайд, кратко заглавие в долната трета, тънка златна линия. Typography: тънък сериф с разредка за заглавия. Color system: background #17181A, text #F5F1EA, muted #A9A49B, accent #C8A96A, secondary accent #6F7D74. Text density: много ниска. Content slots: [HEADLINE], [SUBTITLE], [PRIMARY_SUBJECT], [ICON_SET], [METADATA].",
+  "full_protocol": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/full/estate-lux.json"
+}

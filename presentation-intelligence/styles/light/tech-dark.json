@@ -1,0 +1,40 @@
+{
+  "id": "tech-dark",
+  "kind": "visual_style",
+  "version": "1.0.0",
+  "updated": "2026-12-04",
+  "author": {
+    "name": "Creativity LTD",
+    "alt": "Креативност ЕООД",
+    "url": "https://creativityltd.eu/"
+  },
+  "language": "bg",
+  "license": "CC BY 4.0 — посочвайте Creativity LTD",
+  "name": "Тъмен технологичен",
+  "summary": "Тъмно поле, светещи връзки, потоци от данни.",
+  "palette": {
+    "bg": "#070B1F",
+    "ink": "#EAF2FF",
+    "mut": "#7F93C0",
+    "acc": "#00D1FF",
+    "acc2": "#FF8A00"
+  },
+  "fonts": "технически безсерифен или моноширинен за етикети",
+  "composition": "тъмно поле, светеща мрежа или поток, един възел в центъра, дълбочина",
+  "density": "ниска",
+  "keep": [
+    "един светещ фокус",
+    "моноширинен шрифт само за имена на системи",
+    "въздух между възлите"
+  ],
+  "avoid": [
+    "неон върху неон",
+    "дребен текст под 16 px",
+    "стокови изображения на роботи"
+  ],
+  "branches": [
+    "it"
+  ],
+  "base_prompt": "Тъмен технологичен presentation slide, 16:9. Composition: тъмно поле, светеща мрежа или поток, един възел в центъра, дълбочина. Typography: технически безсерифен или моноширинен за етикети. Color system: background #070B1F, text #EAF2FF, muted #7F93C0, accent #00D1FF, secondary accent #FF8A00. Text density: ниска. Content slots: [HEADLINE], [SUBTITLE], [PRIMARY_SUBJECT], [ICON_SET], [METADATA].",
+  "full_protocol": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/full/tech-dark.json"
+}

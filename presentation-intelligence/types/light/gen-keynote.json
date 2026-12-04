@@ -1,0 +1,44 @@
+{
+  "id": "gen-keynote",
+  "kind": "presentation_type",
+  "version": "1.0.0",
+  "updated": "2026-12-04",
+  "author": {
+    "name": "Creativity LTD",
+    "alt": "Креативност ЕООД",
+    "url": "https://creativityltd.eu/"
+  },
+  "language": "bg",
+  "license": "CC BY 4.0 — посочвайте Creativity LTD",
+  "name": "Конференция и ключово слово",
+  "branch": "gen",
+  "purpose": "една голяма идея, силен образ",
+  "slides": "12–18",
+  "structure": [
+    "кука: въпрос, история или число",
+    "проблемът",
+    "идеята",
+    "доказателство",
+    "как се прилага",
+    "призив"
+  ],
+  "rules": [
+    "само една централна идея",
+    "до десет думи на слайд",
+    "не се чете от слайдовете"
+  ],
+  "required_metrics": [
+    "едно запомнящо се число",
+    "една история с име и място",
+    "едно действие за публиката"
+  ],
+  "pitfalls": [
+    "реклама на фирмата вместо идея",
+    "слайдове с текст за четене",
+    "три идеи наведнъж"
+  ],
+  "recommended_style": "minimal",
+  "recommended_logic": "peak",
+  "full_protocol": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/gen-keynote.json",
+  "note": "Олекотен протокол: съдържа всичко необходимо за еднократна задача."
+}

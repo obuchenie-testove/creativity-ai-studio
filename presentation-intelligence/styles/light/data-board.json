@@ -1,0 +1,43 @@
+{
+  "id": "data-board",
+  "kind": "visual_style",
+  "version": "1.0.0",
+  "updated": "2026-12-04",
+  "author": {
+    "name": "Creativity LTD",
+    "alt": "Креативност ЕООД",
+    "url": "https://creativityltd.eu/"
+  },
+  "language": "bg",
+  "license": "CC BY 4.0 — посочвайте Creativity LTD",
+  "name": "Табло с данни",
+  "summary": "KPI карти и една подчертана стойност.",
+  "palette": {
+    "bg": "#F5F7FB",
+    "ink": "#243555",
+    "mut": "#7C8AA5",
+    "acc": "#1F7A8C",
+    "acc2": "#C0392B"
+  },
+  "fonts": "безсерифен с таблични цифри",
+  "composition": "четири KPI карти горе, една графика отдолу, изводът е в заглавието",
+  "density": "средна–висока",
+  "keep": [
+    "мерна единица и период до всяко число",
+    "един акцентен цвят за важната стойност",
+    "червено само за отклонение"
+  ],
+  "avoid": [
+    "3D графики",
+    "повече от една графика на слайд",
+    "числа без източник"
+  ],
+  "branches": [
+    "adm",
+    "it",
+    "ho",
+    "re"
+  ],
+  "base_prompt": "Табло с данни presentation slide, 16:9. Composition: четири KPI карти горе, една графика отдолу, изводът е в заглавието. Typography: безсерифен с таблични цифри. Color system: background #F5F7FB, text #243555, muted #7C8AA5, accent #1F7A8C, secondary accent #C0392B. Text density: средна–висока. Content slots: [HEADLINE], [SUBTITLE], [PRIMARY_SUBJECT], [ICON_SET], [METADATA].",
+  "full_protocol": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/full/data-board.json"
+}

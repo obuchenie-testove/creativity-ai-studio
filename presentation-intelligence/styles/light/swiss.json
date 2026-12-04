@@ -1,0 +1,42 @@
+{
+  "id": "swiss",
+  "kind": "visual_style",
+  "version": "1.0.0",
+  "updated": "2026-12-04",
+  "author": {
+    "name": "Creativity LTD",
+    "alt": "Креативност ЕООД",
+    "url": "https://creativityltd.eu/"
+  },
+  "language": "bg",
+  "license": "CC BY 4.0 — посочвайте Creativity LTD",
+  "name": "Швейцарска решетка",
+  "summary": "Строга решетка, огромни цифри, червен акцент.",
+  "palette": {
+    "bg": "#FAFAF7",
+    "ink": "#111111",
+    "mut": "#6B6B6B",
+    "acc": "#D7261E",
+    "acc2": "#1C4E9A"
+  },
+  "fonts": "едър гротеск, подравнен вляво, огромни числа",
+  "composition": "модулна решетка, едно огромно число или дума вляво, кратко обяснение вдясно",
+  "density": "средна",
+  "keep": [
+    "подравняване вляво",
+    "една доминираща величина",
+    "ясни полета на решетката"
+  ],
+  "avoid": [
+    "центриран текст",
+    "заоблени форми",
+    "повече от два цвята в графиката"
+  ],
+  "branches": [
+    "adm",
+    "it",
+    "gen"
+  ],
+  "base_prompt": "Швейцарска решетка presentation slide, 16:9. Composition: модулна решетка, едно огромно число или дума вляво, кратко обяснение вдясно. Typography: едър гротеск, подравнен вляво, огромни числа. Color system: background #FAFAF7, text #111111, muted #6B6B6B, accent #D7261E, secondary accent #1C4E9A. Text density: средна. Content slots: [HEADLINE], [SUBTITLE], [PRIMARY_SUBJECT], [ICON_SET], [METADATA].",
+  "full_protocol": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/full/swiss.json"
+}

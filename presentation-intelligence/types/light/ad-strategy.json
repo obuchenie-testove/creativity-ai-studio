@@ -1,0 +1,45 @@
+{
+  "id": "ad-strategy",
+  "kind": "presentation_type",
+  "version": "1.0.0",
+  "updated": "2026-12-04",
+  "author": {
+    "name": "Creativity LTD",
+    "alt": "Креативност ЕООД",
+    "url": "https://creativityltd.eu/"
+  },
+  "language": "bg",
+  "license": "CC BY 4.0 — посочвайте Creativity LTD",
+  "name": "Стратегия и приоритети",
+  "branch": "adm",
+  "purpose": "визия, приоритети, ресурси, план",
+  "slides": "12–16",
+  "structure": [
+    "контекст и промени в средата",
+    "визия",
+    "измерими цели",
+    "приоритети и какво спираме",
+    "ресурси",
+    "рискове",
+    "пътна карта с отговорници и срокове"
+  ],
+  "rules": [
+    "всеки приоритет има отговорник и срок",
+    "задължителен слайд „какво няма да правим“",
+    "пътна карта, а не списък с желания"
+  ],
+  "required_metrics": [
+    "цели по години с мерни единици",
+    "нужен бюджет по приоритети",
+    "индикатори за ранно предупреждение"
+  ],
+  "pitfalls": [
+    "десет приоритета",
+    "визия без числа",
+    "план без ресурс"
+  ],
+  "recommended_style": "swiss",
+  "recommended_logic": "systems",
+  "full_protocol": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/ad-strategy.json",
+  "note": "Олекотен протокол: съдържа всичко необходимо за еднократна задача."
+}

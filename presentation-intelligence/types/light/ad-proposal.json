@@ -1,0 +1,46 @@
+{
+  "id": "ad-proposal",
+  "kind": "presentation_type",
+  "version": "1.0.0",
+  "updated": "2026-12-04",
+  "author": {
+    "name": "Creativity LTD",
+    "alt": "Креативност ЕООД",
+    "url": "https://creativityltd.eu/"
+  },
+  "language": "bg",
+  "license": "CC BY 4.0 — посочвайте Creativity LTD",
+  "name": "Проектно предложение",
+  "branch": "adm",
+  "purpose": "за клиент, институция или партньор",
+  "slides": "10–14",
+  "structure": [
+    "нужда на възложителя",
+    "цел и очаквани резултати",
+    "подход и методология",
+    "график",
+    "екип и роли",
+    "бюджет",
+    "рискове и мерки",
+    "следваща стъпка"
+  ],
+  "rules": [
+    "резултатите са измерими",
+    "графикът е реалистичен",
+    "без чужди лога и имена без разрешение"
+  ],
+  "required_metrics": [
+    "резултати с мерни единици",
+    "бюджет по дейности",
+    "срок по етапи"
+  ],
+  "pitfalls": [
+    "методология без връзка със задачата",
+    "бюджет без разбивка",
+    "обещания без капацитет"
+  ],
+  "recommended_style": "corp-brand",
+  "recommended_logic": "backward",
+  "full_protocol": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/types/full/ad-proposal.json",
+  "note": "Олекотен протокол: съдържа всичко необходимо за еднократна задача."
+}

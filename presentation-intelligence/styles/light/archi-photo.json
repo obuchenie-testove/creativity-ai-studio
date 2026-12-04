@@ -1,0 +1,42 @@
+{
+  "id": "archi-photo",
+  "kind": "visual_style",
+  "version": "1.0.0",
+  "updated": "2026-12-04",
+  "author": {
+    "name": "Creativity LTD",
+    "alt": "Креативност ЕООД",
+    "url": "https://creativityltd.eu/"
+  },
+  "language": "bg",
+  "license": "CC BY 4.0 — посочвайте Creativity LTD",
+  "name": "Архитектурна фотография",
+  "summary": "Голяма снимка и спокоен панел с текста.",
+  "palette": {
+    "bg": "#F4F2EE",
+    "ink": "#1F2A33",
+    "mut": "#6E7A85",
+    "acc": "#B07D4B",
+    "acc2": "#2F5D50"
+  },
+  "fonts": "съвременен безсерифен, светли заглавия",
+  "composition": "снимка на две трети от слайда, текстов панел отстрани, тънка линия между тях",
+  "density": "ниска",
+  "keep": [
+    "една снимка на слайд",
+    "панелът не влиза върху важното в кадъра",
+    "еднаква височина на панелите"
+  ],
+  "avoid": [
+    "колажи от четири снимки",
+    "текст върху небе и фасада едновременно",
+    "силни филтри"
+  ],
+  "branches": [
+    "re",
+    "ho",
+    "gen"
+  ],
+  "base_prompt": "Архитектурна фотография presentation slide, 16:9. Composition: снимка на две трети от слайда, текстов панел отстрани, тънка линия между тях. Typography: съвременен безсерифен, светли заглавия. Color system: background #F4F2EE, text #1F2A33, muted #6E7A85, accent #B07D4B, secondary accent #2F5D50. Text density: ниска. Content slots: [HEADLINE], [SUBTITLE], [PRIMARY_SUBJECT], [ICON_SET], [METADATA].",
+  "full_protocol": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence/styles/full/archi-photo.json"
+}
