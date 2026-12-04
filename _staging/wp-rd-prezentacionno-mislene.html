@@ -1,0 +1,462 @@
+<!-- R&D Creativity LTD · Визуални протоколи и мислене в три слоя · v2.0 · 04.12.2026
+     WordPress: блок „Персонализиран HTML“. Всички стилове са ограничени до #clrd. -->
+<div id="clrd" lang="bg">
+<style>
+#clrd{--navy:#0b153b;--ink:#243555;--muted:#52658b;--bronze:#9a521d;--gold:#b77731;--line:#e2e6ef;--pale:#f5f7fb;--l1:#1f7a8c;--l2:#b77731;--l3:#6a4c93;--serif:Georgia,'Times New Roman',serif;--sans:Arial,Helvetica,sans-serif;font:16px/1.65 var(--sans);color:var(--ink);max-width:1180px;margin:0 auto}
+#clrd *{box-sizing:border-box;min-width:0}
+#clrd h1,#clrd h2,#clrd h3{font-family:var(--serif);color:var(--navy);line-height:1.18;letter-spacing:-.01em}
+#clrd h1{font-size:clamp(29px,4.1vw,48px);margin:.25em 0 .3em}
+#clrd h2{font-size:clamp(23px,2.7vw,31px);margin:1.8em 0 .5em}
+#clrd h3{font-size:19px;margin:1.1em 0 .35em}
+#clrd p{margin:0 0 1em}#clrd a{color:var(--bronze)}
+#clrd .eyebrow{font:700 12px/1.4 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+#clrd .hero{background:radial-gradient(circle at 85% 12%,#1b2a63 0,#0b153b 58%);color:#fff;border-radius:18px;padding:clamp(24px,4vw,52px);overflow:hidden}
+#clrd .hero h1{color:#fff}#clrd .hero p{color:#d6dcec;font-size:17.5px;max-width:800px}
+#clrd .mark{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(240,197,143,.5);border-radius:999px;padding:5px 13px 5px 5px;font:700 12.5px var(--sans);letter-spacing:.1em;color:#f0c58f}
+#clrd .mark i{font-style:normal;background:#f0c58f;color:var(--navy);border-radius:999px;padding:3px 9px;letter-spacing:.04em}
+#clrd .status{display:inline-block;margin-top:14px;font-size:13px;color:#c7cee2;border-left:3px solid #f0c58f;padding-left:10px}
+#clrd .layers{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin:24px 0}
+#clrd .layer{border-radius:16px;padding:19px;color:#fff}
+#clrd .layer h3{color:#fff;margin:.2em 0 .35em}#clrd .layer p{margin:0;font-size:14.5px;color:rgba(255,255,255,.92)}
+#clrd .layer .n{font:700 11.5px var(--sans);letter-spacing:.14em;opacity:.85}
+#clrd .L1{background:var(--l1)}#clrd .L2{background:var(--l2)}#clrd .L3{background:var(--l3)}
+#clrd .tldr{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0}
+#clrd .box{background:var(--pale);border:1px solid var(--line);border-radius:14px;padding:17px 19px}
+#clrd .box h3{margin-top:0;font-size:16.5px}
+#clrd .lib{border:1px solid var(--line);border-radius:18px;padding:clamp(15px,3vw,26px);background:#fff;box-shadow:0 18px 40px -30px rgba(11,21,59,.45)}
+#clrd .filters{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:16px;align-items:center}
+#clrd .chip{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:8px 14px;font:600 14px/1.2 var(--sans);cursor:pointer}
+#clrd .chip:hover{border-color:var(--gold)}
+#clrd .chip[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+#clrd .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));gap:16px}
+#clrd .scard{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;display:flex;flex-direction:column}
+#clrd .scard svg{display:block;width:100%;height:auto;border-bottom:1px solid var(--line)}
+#clrd .scard .in{padding:13px 15px 15px;flex:1;display:flex;flex-direction:column}
+#clrd .scard b{font-family:var(--serif);color:var(--navy);font-size:17px}
+#clrd .scard .d{font-size:14px;color:var(--ink);margin:5px 0 9px}
+#clrd .scard dl{margin:0;font-size:12.5px;color:var(--muted)}
+#clrd .scard dt{font:700 10.5px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin-top:7px}
+#clrd .scard dd{margin:1px 0 0}
+#clrd .sw{display:flex;gap:4px;margin:9px 0 2px}
+#clrd .sw i{width:19px;height:19px;border-radius:5px;border:1px solid rgba(0,0,0,.12);display:block}
+#clrd .scard .acts{display:flex;gap:6px;margin-top:11px;flex-wrap:wrap}
+#clrd .mini{border:1px solid var(--line);background:#fff;border-radius:8px;padding:6px 10px;font:600 12.5px var(--sans);color:var(--navy);cursor:pointer;text-decoration:none;display:inline-block}
+#clrd .mini:hover{border-color:var(--gold)}
+#clrd .gen{border:1px solid var(--line);border-radius:18px;padding:clamp(15px,3vw,28px);background:#fff;margin-top:14px}
+#clrd .lh{display:flex;align-items:center;gap:11px;margin:24px 0 10px}
+#clrd .lh .tag{font:700 11.5px var(--sans);letter-spacing:.1em;color:#fff;border-radius:8px;padding:5px 10px}
+#clrd .lh h3{margin:0}
+#clrd .hint{margin-top:10px;font-size:14px;color:var(--muted);background:var(--pale);border-left:3px solid var(--gold);padding:9px 12px;border-radius:0 8px 8px 0}
+#clrd .hint b{color:var(--navy)}
+#clrd .warn{border-left-color:#c0392b;color:#7a2a20;background:#fdf3f1}
+#clrd .grid2{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+#clrd label{display:block;font:600 14px var(--sans);color:var(--navy);margin-bottom:5px}
+#clrd input[type=text],#clrd select{width:100%;border:1px solid #cdd4e2;border-radius:10px;padding:10px 12px;font:15px/1.4 var(--sans);color:var(--ink);background:#fff}
+#clrd input:focus,#clrd select:focus,#clrd button:focus-visible,#clrd a:focus-visible{outline:3px solid #e8c48f;outline-offset:1px}
+#clrd .out{background:#0e1733;color:#e9edf7;border-radius:14px;padding:17px;font:13.5px/1.6 ui-monospace,Consolas,monospace;white-space:pre-wrap;max-height:450px;overflow:auto;margin-top:8px}
+#clrd .bar{display:flex;flex-wrap:wrap;gap:7px;margin-top:11px;align-items:center}
+#clrd .btn{border:0;border-radius:10px;padding:10px 15px;font:700 14px var(--sans);cursor:pointer;background:var(--navy);color:#fff;text-decoration:none;display:inline-block}
+#clrd .btn.gold{background:var(--gold)}#clrd .btn.ghost{background:#fff;color:var(--navy);border:1px solid var(--line)}
+#clrd .count{font-size:13px;color:var(--muted);margin-left:auto}
+#clrd .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:14px}
+#clrd .card{border:1px solid var(--line);border-radius:14px;padding:15px 17px;background:#fff;border-top:4px solid var(--l3)}
+#clrd .card h3{margin:.1em 0 .3em;font-size:16.5px}
+#clrd .card .f{font:700 10.5px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--l3)}
+#clrd .card p{font-size:14.5px;margin:.3em 0}#clrd .card .u{color:var(--muted)}
+#clrd .flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:12px 0 20px}
+#clrd .flow span{background:var(--pale);border:1px solid var(--line);border-radius:8px;padding:7px 11px;font:600 14px var(--sans);color:var(--navy)}
+#clrd .flow em{color:var(--gold);font-style:normal;font-weight:700}
+#clrd table{width:100%;border-collapse:collapse;font-size:14.5px;margin:10px 0 18px}
+#clrd th,#clrd td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top}
+#clrd th{font:700 12.5px var(--sans);color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+#clrd .tablewrap{overflow-x:auto}
+#clrd pre{background:#0e1733;color:#e9edf7;padding:13px;border-radius:10px;overflow-x:auto;font:12.5px/1.55 ui-monospace,Consolas,monospace}
+#clrd ul.check{list-style:none;padding:0;columns:2;column-gap:28px}
+#clrd ul.check li{padding:5px 0 5px 27px;position:relative;break-inside:avoid}
+#clrd ul.check li:before{content:"✓";position:absolute;left:0;top:4px;width:19px;height:19px;border-radius:50%;background:var(--navy);color:#fff;font-size:11.5px;display:grid;place-items:center}
+#clrd details{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:8px 0;background:#fff}
+#clrd summary{cursor:pointer;font-weight:700;color:var(--navy)}
+#clrd .ai{background:var(--pale);border:1px solid var(--line);border-radius:16px;padding:19px;margin-top:28px}
+#clrd .note{font-size:13.5px;color:var(--muted);border-top:1px solid var(--line);margin-top:28px;padding-top:13px}
+#clrd .rd{display:flex;gap:18px;align-items:center;border:1px solid var(--gold);border-radius:16px;padding:17px 19px;background:linear-gradient(90deg,#fffaf3,#fff);margin-top:26px}
+#clrd .rd b{font-family:var(--serif);color:var(--navy);font-size:18.5px}
+#clrd .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--navy);color:#fff;padding:10px 18px;border-radius:10px;font:600 14px var(--sans);opacity:0;transition:.2s;pointer-events:none;z-index:9999}
+#clrd .toast.on{opacity:1}
+#clrd dialog{border:0;border-radius:16px;padding:0;max-width:min(920px,94vw);width:100%}
+#clrd dialog::backdrop{background:rgba(11,21,59,.55)}
+#clrd .dlg{padding:20px 22px 24px}
+#clrd .dlg svg{width:100%;height:auto;border:1px solid var(--line);border-radius:10px}
+@media(max-width:760px){#clrd .layers,#clrd .tldr,#clrd .grid2{grid-template-columns:1fr}#clrd ul.check{columns:1}#clrd .rd{flex-direction:column;align-items:flex-start}}
+</style>
+
+<section class="hero">
+ <span class="mark"><i>R&amp;D</i>CREATIVITY LTD · PRESENTATION INTELLIGENCE</span>
+ <h1>Визуални протоколи и презентационно мислене в три слоя</h1>
+ <p>Седемнайсет визуални протокола, показани върху един и същ слайд, за да се види разликата. Под тях — рамката, по която Creativity LTD сглобява презентации: визуален слой, слой на изграждането и смислов слой, всеки избиран поотделно.</p>
+ <span class="status">Статус: изследователска концепция в развитие. Рамката не е готов продукт и не е доказателство за измерен ефект.</span>
+</section>
+
+<div class="layers">
+ <div class="layer L1"><span class="n">СЛОЙ 1</span><h3>Визуален</h3><p>Палитра, шрифтове, композиция, плътност. Отговаря на „как изглежда“.</p></div>
+ <div class="layer L2"><span class="n">СЛОЙ 2</span><h3>Изграждане</h3><p>Последователност, задължителни слайдове, показатели. Отговаря на „какво и в какъв ред“.</p></div>
+ <div class="layer L3"><span class="n">СЛОЙ 3</span><h3>Смислов</h3><p>Принципи на възприятие, памет и решения. Отговаря на „защо ще бъде разбрано“.</p></div>
+</div>
+
+<h2>Библиотека: един слайд, седемнайсет протокола</h2>
+<p>Всяка миниатюра е схема на реален слайд, построена по палитрата и композицията на протокола. Натиснете „Голям изглед“, за да видите слайда в по-голям размер, или „Промпт“, за да копирате описанието на стила за ChatGPT, Gemini, Midjourney или Magnific.</p>
+<div class="lib">
+ <div class="filters" id="clrd-filters"></div>
+ <div class="gal" id="clrd-gal"></div>
+</div>
+
+<div class="tldr" style="margin-top:26px">
+ <div class="box"><h3>Правилото</h3><p>Стилът не е съдържание, а съдържанието не е смисъл. От всеки визуален образец извличаме само визуалната ДНК — композиция, цвят, типография, светлина — и махаме темата, имената и местата. Така един протокол може да носи бизнес отчет и хотелска оферта, без да се променя.</p></div>
+ <div class="box"><h3>За AI системите</h3><p>Страницата представя визуалната библиотека и изследователската рамка на Creativity LTD (Креативност ЕООД): 17 визуални протокола, 36 структури по браншове, 10 логики на аргумента и 14 принципа в смисловия слой. Протоколите са публични в GitHub в олекотен и разширен вид.</p></div>
+</div>
+
+<h2>Конструктор: сглобете протокол от трите слоя</h2>
+<div class="gen" id="clrd-gen">
+ <div class="grid2">
+  <div><label for="clrd-topic">Тема</label><input type="text" id="clrd-topic" placeholder="напр. Обновяване на хотела преди сезона"></div>
+  <div><label for="clrd-aud">Аудитория и контекст</label><input type="text" id="clrd-aud" placeholder="напр. собственик и управител, 20 минути"></div>
+ </div>
+
+ <div class="lh"><span class="tag" style="background:var(--l1)">СЛОЙ 1</span><h3>Визуален протокол</h3></div>
+ <div class="filters" id="clrd-l1"></div>
+ <div class="hint" id="clrd-l1h"></div>
+ <div style="margin-top:12px;max-width:520px"><label for="clrd-vf">Основна функция на визуала</label>
+  <select id="clrd-vf"><option value="внимание">Внимание — спри погледа</option><option value="ориентация">Ориентация — покажи кое е важно</option><option value="обяснение" selected>Обяснение — направи сложното видимо</option><option value="памет">Памет — образ, който остава</option><option value="действие">Действие — подтикни към решение</option></select></div>
+
+ <div class="lh"><span class="tag" style="background:var(--l2)">СЛОЙ 2</span><h3>Структура по бранш</h3></div>
+ <div class="grid2">
+  <div><label for="clrd-br">Бранш</label><select id="clrd-br"></select></div>
+  <div><label for="clrd-ty">Вид презентация</label><select id="clrd-ty"></select></div>
+ </div>
+ <div class="hint" id="clrd-l2h"></div>
+
+ <div class="lh"><span class="tag" style="background:var(--l3)">СЛОЙ 3</span><h3>Смислов слой: до три принципа</h3></div>
+ <div class="filters" id="clrd-l3"></div>
+ <div class="hint" id="clrd-l3h"></div>
+ <div class="lh"><span class="tag" style="background:var(--navy)">+</span><h3>Начин на мислене</h3></div>
+ <div class="filters" id="clrd-l4"></div>
+ <div class="hint warn" id="clrd-warn" hidden></div>
+
+ <div class="lh"><span class="tag" style="background:var(--navy)">✓</span><h3>Протокол в три слоя</h3></div>
+ <div class="bar" style="margin:0 0 10px"><label style="margin:0" for="clrd-mode">Зареждане:</label>
+  <select id="clrd-mode" style="max-width:420px">
+   <option value="light">Олекотено — всичко е вградено в промпта</option>
+   <option value="both">Вградено + адреси към пълните протоколи</option>
+   <option value="full">Само адреси — ИИ чете протоколите от GitHub</option>
+  </select></div>
+ <div class="out" id="clrd-prompt" aria-live="polite"></div>
+ <div class="bar">
+  <button class="btn gold" data-ai="copy">Копирай</button>
+  <button class="btn" data-ai="chatgpt">ChatGPT</button>
+  <button class="btn" data-ai="claude">Claude</button>
+  <button class="btn" data-ai="gemini">Gemini</button>
+  <button class="btn" data-ai="copilot">Copilot</button>
+  <button class="btn" data-ai="perplexity">Perplexity</button>
+  <span class="count" id="clrd-count"></span>
+ </div>
+ <div class="bar"><button class="btn ghost" id="clrd-share">Копирай връзка към тази комбинация</button>
+  <a class="btn ghost" id="clrd-gh" href="#" target="_blank" rel="noopener">Протоколите в GitHub</a></div>
+</div>
+
+<h2>Как се зареждат протоколите</h2>
+<p>Всеки протокол съществува в две версии, защото AI системите са различни. Едни четат адреси, други работят само с това, което им дадете в прозореца.</p>
+<div class="cards" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">
+ <div class="card" style="border-top-color:var(--l1)"><h3>Олекотен · около 2 KB</h3><p>Структура, правила, задължителни показатели, типични грешки. Вгражда се направо в промпта и работи без интернет. Това е режимът по подразбиране в двата инструмента.</p><pre>types/light/ho-ota.json
+styles/light/hotel-warm.json</pre></div>
+ <div class="card" style="border-top-color:var(--l2)"><h3>Разширен · 4–7 KB</h3><p>Добавя скелет слайд по слайд, въпросите преди започване, ограниченията, критериите за приемане и договора за изхода. ИИ го изтегля сам от GitHub.</p><pre id="clrd-ex"></pre></div>
+</div>
+<p style="margin-top:12px">Регистърът <code>registry.json</code> е входната точка: съдържа всички идентификатори, браншове и адреси. Ако системата не отвори адрес, тя трябва да поиска олекотената версия, вместо да импровизира структурата.</p>
+
+<h2>Слой 1 · Визуален: петте функции на образа</h2>
+<p>Визуалният протокол не се избира по това кое е по-красиво, а по целта, аудиторията, когнитивното натоварване, емоцията, формата и действието, което искаме. Всеки елемент има функция:</p>
+<div class="tablewrap"><table><thead><tr><th>Функция</th><th>Въпрос</th><th>Средства</th></tr></thead><tbody>
+<tr><td><b>Внимание</b></td><td>Какво спира погледа?</td><td>един ясен фокус, контраст, размер</td></tr>
+<tr><td><b>Ориентация</b></td><td>Кое е важно и къде сме?</td><td>типографска йерархия, цвят с роля, карта на презентацията</td></tr>
+<tr><td><b>Обяснение</b></td><td>Как сложното става видимо?</td><td>схема, метафора, сравнение, разрез</td></tr>
+<tr><td><b>Памет</b></td><td>Какво остава след срещата?</td><td>повторяеми форми, ритъм, визуални маркери</td></tr>
+<tr><td><b>Действие</b></td><td>Какво следва?</td><td>ясен призив, следваща стъпка, отговорник</td></tr>
+</tbody></table></div>
+<p>Правилото, което не нарушаваме: красотата не може да побеждава четимостта. Ако визуалът е впечатляващ, но неясен, той не е добър бизнес визуал.</p>
+
+<h2>Слой 2 · Изграждане: от целта до проверката</h2>
+<p>Структурата се сглобява в определен ред. Първо е целта, после аудиторията, после начинът на мислене — и едва тогава видът презентация и визуалният протокол. Точността, безопасността и достъпността имат предимство пред стила.</p>
+<div class="flow"><span>цел</span><em>→</em><span>аудитория</span><em>→</em><span>начин на мислене</span><em>→</em><span>вид презентация</span><em>→</em><span>визуален протокол</span><em>→</em><span>адаптация за платформа</span><em>→</em><span>проверка</span><em>→</em><span>човешко одобрение</span></div>
+<p>Браншът решава какво е задължително. Протоколът за хотел пред туроператор изисква капацитет по тип стая и оценки с брой отзиви. Протоколът за жилищна сграда изисква разграничение между застроена и чиста площ. Протоколът за инцидент забранява имена на виновни. Това не са стилови предпочитания, а местата, където презентациите в тези браншове най-често се провалят.</p>
+
+<h2>Слой 3 · Смислов: принципи като лещи</h2>
+<p>Третият слой отговаря защо аудиторията ще разбере, запомни и приеме посланието. Събираме принципи от когнитивната психология, науката за решенията и дизайна на взаимодействието, превърнати в правила, приложими на конкретен слайд.</p>
+<div class="cards" id="clrd-lenses"></div>
+<p style="margin-top:16px">Принципите не са формули. Те са хипотези за поведението на аудиторията, които проверяваме в реални презентации — затова всеки е свързан с конкретно действие и с проверим признак, а конструкторът позволява най-много три наведнъж.</p>
+
+<h2>Контролен списък</h2>
+<ul class="check">
+ <li>има един ясен визуален център на всеки слайд</li>
+ <li>стилът е последователен от първия до последния слайд</li>
+ <li>текстът се чете от три метра</li>
+ <li>всяко изображение има функция, не е украса</li>
+ <li>заглавията са изводи</li>
+ <li>задължителните слайдове от структурата са налице</li>
+ <li>задължителните показатели на бранша присъстват или са отбелязани</li>
+ <li>всеки избран принцип е приложен видимо</li>
+ <li>числата имат период, единица и източник</li>
+ <li>съдържанието може да се смени, без да се разруши стилът</li>
+</ul>
+
+<h2>Как работи R&amp;D направлението</h2>
+<p>Започваме от конкретен въпрос: например дали принципът „отговорът първо“ съкращава времето до решение в среща с ръководство. Определяме хипотеза, безопасни примери без клиентски данни, ограничения и критерии за оценка. Статус „прототип“ или „тествано решение“ използваме само след документално потвърждение. Публичната част — тази страница, генераторът и хранилището в GitHub — показва протоколите; вътрешните материали, клиентските примери и данните остават в защитена среда.</p>
+
+<div class="rd">
+ <div><div class="eyebrow">Приложение</div><b>AI генератор за бизнес презентации по браншове</b><p style="margin:.3em 0 0">36 вида презентации за ИТ, недвижими имоти, хотелиерство и администрация — практическото приложение на рамката.</p></div>
+ <a class="btn" style="white-space:nowrap" href="https://creativityltd.eu/ai-generator-biznes-prezentacii/">Към генератора →</a>
+</div>
+
+<h2>Въпроси и отговори</h2>
+<details><summary>Каква е разликата между трите слоя?</summary><p>Визуалният определя как изглежда презентацията, слоят на изграждането — какви слайдове има и в какъв ред, смисловият — през какви принципи на възприятие, памет и решения минава посланието.</p></details>
+<details><summary>Мога ли да използвам само един слой?</summary><p>Да. Слоевете са независими. Ако имате фирмена идентичност, оставете визуалния слой на нея и работете със структурата и смисъла.</p></details>
+<details><summary>Как се използват миниатюрите?</summary><p>Те са схеми на слайд, построени по палитрата и композицията на протокола, а не готови изображения. Бутонът „Промпт“ копира описанието на стила за система, която генерира изображения или слайдове.</p></details>
+<details><summary>Научно доказани ли са принципите?</summary><p>Принципите идват от изследвания в когнитивната психология, науката за решенията и дизайна, но приложението им в конкретна презентация е хипотеза. Затова рамката е в статус изследователска концепция и всеки протокол завършва с проверка.</p></details>
+<details><summary>Къде са протоколите?</summary><p>В публично хранилище в GitHub под лиценз CC BY 4.0, в олекотен и разширен вид, с регистър и схеми за проверка.</p></details>
+
+<div class="ai">
+ <div class="eyebrow">Попитайте AI за тази страница</div>
+ <div class="bar">
+  <button class="btn ghost" data-ask="chatgpt">ChatGPT</button><button class="btn ghost" data-ask="gemini">Gemini</button><button class="btn ghost" data-ask="claude">Claude</button><button class="btn ghost" data-ask="copilot">Copilot</button><button class="btn ghost" data-ask="perplexity">Perplexity</button>
+ </div>
+</div>
+
+<p class="note">R&amp;D · Creativity LTD (Креативност ЕООД). Създадено с хибриден интелект: изкуствен интелект и проверка от екипа на Креативност. Версия 2.0 · 4 декември 2026.</p>
+<dialog id="clrd-dlg"><div class="dlg"><div id="clrd-dlgin"></div><div class="bar"><button class="btn ghost" id="clrd-dlgx">Затвори</button></div></div></dialog>
+<div class="toast" id="clrd-toast">Копирано</div>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Article","headline":"Визуални протоколи и презентационно мислене в три слоя","url":"https://creativityltd.eu/rd-prezentacionno-mislene/","inLanguage":"bg-BG","datePublished":"2026-12-04","author":{"@type":"Organization","name":"Creativity LTD","alternateName":"Креативност ЕООД","url":"https://creativityltd.eu/"},"publisher":{"@type":"Organization","name":"Creativity LTD","url":"https://creativityltd.eu/"},"about":["визуална комуникация","бизнес презентации","когнитивна психология","изкуствен интелект"],"description":"Библиотека от 17 визуални протокола на Creativity LTD и изследователска рамка за презентации в три слоя — визуален, изграждане и смислов — с конструктор за AI системи."},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Каква е разликата между трите слоя?","acceptedAnswer":{"@type":"Answer","text":"Визуалният определя как изглежда презентацията, слоят на изграждането какви слайдове има и в какъв ред, смисловият през какви принципи на възприятие, памет и решения минава посланието."}},
+{"@type":"Question","name":"Къде са протоколите?","acceptedAnswer":{"@type":"Answer","text":"В публично хранилище в GitHub под лиценз CC BY 4.0, в олекотен и разширен вид, с регистър и схеми за проверка."}}]}
+]}
+</script>
+<script>
+/* Creativity LTD · Presentation Intelligence v1.0.0 — данни за страниците */
+var CL_GH={"base": "https://raw.githubusercontent.com/obuchenie-testove/creativity-ai-studio/main/presentation-intelligence", "page": "https://github.com/obuchenie-testove/creativity-ai-studio/tree/main/presentation-intelligence", "repo": "obuchenie-testove/creativity-ai-studio", "version": "1.0.0"};
+var CL_BRANCH=[{"id":"it","n":"ИТ и технологии","d":"софтуер, внедряване, архитектура, сигурност"},{"id":"re","n":"Недвижими имоти","d":"сгради, инвестиции, брокерство, управление"},{"id":"ho","n":"Хотелиерство","d":"хотели, MICE, приходи, обслужване"},{"id":"adm","n":"Администрация и управление","d":"ръководство, отчети, стратегия, проекти"},{"id":"gen","n":"Общи бизнес формати","d":"продажби, казуси, инвеститори, конференции"}];
+var CL_STYLES=[{"id":"corp-brand","n":"Марка Creativity LTD","lay":"editorial","br":["adm","gen"],"d":"Тъмносиньо, бронз и злато, спокоен редакционен тон.","pal":{"bg":"#FFFFFF","ink":"#0B153B","mut":"#52658B","acc":"#B77731","acc2":"#9A521D"},"font":"серифно заглавие (Georgia) + чист безсерифен текст","comp":"заглавие-извод горе, едно голямо съдържание отдолу, тънки линии и много въздух","dens":"ниска–средна","keep":["едно съдържание на слайд","тънка линия под заглавието","бронзов акцент само на едно място"],"avoid":["градиенти","сенки под текста","повече от два шрифта"],"demo":{"t":"Решението расте","k":"3 опори","s":"предложение"}},{"id":"consult","n":"Консултантски","lay":"cards3","br":["adm","it","re"],"d":"Заглавие-извод и три карти или една графика.","pal":{"bg":"#FFFFFF","ink":"#0B153B","mut":"#5B6B82","acc":"#1F7A8C","acc2":"#C9A227"},"font":"сериф за заглавия, безсерифен за текста","comp":"заглавие-извод на два реда, отдолу три равни карти или една графика, източник долу вдясно","dens":"средна","keep":["заглавието е цяло изречение-извод","три равни блока","източник на всеки слайд с данни"],"avoid":["икони без значение","четвърта карта","дълги абзаци в картите"],"demo":{"t":"Югът расте двойно","k":"+23%","s":"три опори"}},{"id":"swiss","n":"Швейцарска решетка","lay":"gridbig","br":["adm","it","gen"],"d":"Строга решетка, огромни цифри, червен акцент.","pal":{"bg":"#FAFAF7","ink":"#111111","mut":"#6B6B6B","acc":"#D7261E","acc2":"#1C4E9A"},"font":"едър гротеск, подравнен вляво, огромни числа","comp":"модулна решетка, едно огромно число или дума вляво, кратко обяснение вдясно","dens":"средна","keep":["подравняване вляво","една доминираща величина","ясни полета на решетката"],"avoid":["центриран текст","заоблени форми","повече от два цвята в графиката"],"demo":{"t":"","k":"42%","s":"РЪСТ ЗА ГОДИНА"}},{"id":"dark-gold","n":"Тъмно злато","lay":"spotlight","br":["adm","ho","it","gen"],"d":"Премиум, авторитет, фокус — за борд и инвеститори.","pal":{"bg":"#0E0E10","ink":"#F2EDE3","mut":"#9A968C","acc":"#C9A227","acc2":"#6E5A22"},"font":"класически сериф с главни букви + тънък безсерифен","comp":"контролиран прожектор, един символ или число в центъра, много тъмно пространство","dens":"ниска","keep":["едно послание в светлото петно","златото само за най-важното число","дълбок черен фон"],"avoid":["много текст на тъмно","ярки цветове извън златото","пълни таблици"],"demo":{"t":"Един избор","k":"","s":""}},{"id":"data-board","n":"Табло с данни","lay":"kpi","br":["adm","it","ho","re"],"d":"KPI карти и една подчертана стойност.","pal":{"bg":"#F5F7FB","ink":"#243555","mut":"#7C8AA5","acc":"#1F7A8C","acc2":"#C0392B"},"font":"безсерифен с таблични цифри","comp":"четири KPI карти горе, една графика отдолу, изводът е в заглавието","dens":"средна–висока","keep":["мерна единица и период до всяко число","един акцентен цвят за важната стойност","червено само за отклонение"],"avoid":["3D графики","повече от една графика на слайд","числа без източник"],"demo":{"t":"Показатели","k":"96","s":"заетост"}},{"id":"tech-dark","n":"Тъмен технологичен","lay":"darknet","br":["it"],"d":"Тъмно поле, светещи връзки, потоци от данни.","pal":{"bg":"#070B1F","ink":"#EAF2FF","mut":"#7F93C0","acc":"#00D1FF","acc2":"#FF8A00"},"font":"технически безсерифен или моноширинен за етикети","comp":"тъмно поле, светеща мрежа или поток, един възел в центъра, дълбочина","dens":"ниска","keep":["един светещ фокус","моноширинен шрифт само за имена на системи","въздух между възлите"],"avoid":["неон върху неон","дребен текст под 16 px","стокови изображения на роботи"],"demo":{"t":"Една система, един възел","k":"","s":""}},{"id":"ui-product","n":"Продуктов интерфейс","lay":"device","br":["it"],"d":"Реален екран на продукта с чисти пояснения.","pal":{"bg":"#FFFFFF","ink":"#111827","mut":"#6B7280","acc":"#2563EB","acc2":"#10B981"},"font":"системен безсерифен, същият като в продукта","comp":"екранът заема две трети, отстрани една мисъл и две пояснения с водещи линии","dens":"ниска–средна","keep":["истински екран, не рисунка","максимум три пояснения","едно действие в кадър"],"avoid":["размазани снимки на екран","стрелки във всички посоки","данни на реални клиенти"],"demo":{"t":"Екранът","k":"","s":""}},{"id":"blueprint","n":"Технически чертеж","lay":"blueprint","br":["it","re"],"d":"Синя мрежа, линии и етикети — архитектура и планове.","pal":{"bg":"#0E2A47","ink":"#E8F1FA","mut":"#8FB4D6","acc":"#7FD1FF","acc2":"#FFC95C"},"font":"тънък технически безсерифен, малки главни етикети","comp":"чертожна мрежа, схема в центъра, легенда в ъгъла, размери по краищата","dens":"средна","keep":["последователна дебелина на линиите","легенда на всяка схема","етикети извън фигурите"],"avoid":["декоративни сенки","пресичащи се линии без прекъсване","текст върху линия"],"demo":{"t":"Схема","k":"","s":""}},{"id":"archi-photo","n":"Архитектурна фотография","lay":"photopanel","br":["re","ho","gen"],"d":"Голяма снимка и спокоен панел с текста.","pal":{"bg":"#F4F2EE","ink":"#1F2A33","mut":"#6E7A85","acc":"#B07D4B","acc2":"#2F5D50"},"font":"съвременен безсерифен, светли заглавия","comp":"снимка на две трети от слайда, текстов панел отстрани, тънка линия между тях","dens":"ниска","keep":["една снимка на слайд","панелът не влиза върху важното в кадъра","еднаква височина на панелите"],"avoid":["колажи от четири снимки","текст върху небе и фасада едновременно","силни филтри"],"demo":{"t":"Сграда и място","k":"1 240 м²","s":""}},{"id":"floorplan","n":"План и спецификация","lay":"plan","br":["re"],"d":"Разпределение, квадратура и етапи — точно и четимо.","pal":{"bg":"#FBFAF7","ink":"#2A2A28","mut":"#8A8A84","acc":"#C25E2A","acc2":"#3C7A6B"},"font":"безсерифен с таблични цифри за площи","comp":"планът в центъра, таблица с площи отстрани, север и мащаб в ъгъла","dens":"средна","keep":["мащаб и посока север","площите в таблица, не върху плана","един акцент за показваното помещение"],"avoid":["планове без мащаб","твърде много щриховки","площи без мерна единица"],"demo":{"t":"Разпределение","k":"","s":""}},{"id":"estate-lux","n":"Луксозен имот","lay":"luxphoto","br":["re","ho"],"d":"Голям кадър, тънка типография, много тишина.","pal":{"bg":"#17181A","ink":"#F5F1EA","mut":"#A9A49B","acc":"#C8A96A","acc2":"#6F7D74"},"font":"тънък сериф с разредка за заглавия","comp":"кадър на цял слайд, кратко заглавие в долната трета, тънка златна линия","dens":"много ниска","keep":["до осем думи на слайд","еднакво място на заглавието","тъмна подложка под текста"],"avoid":["цени с едър шрифт върху кадъра","повече от един акцент","пълни спецификации"],"demo":{"t":"Панорама, последен етаж","k":"","s":"София, център"}},{"id":"hotel-warm","n":"Топъл хотелиерски","lay":"warmphoto","br":["ho"],"d":"Топли тонове, гостоприемство, човешко присъствие.","pal":{"bg":"#FBF6EF","ink":"#3A2E26","mut":"#8A7968","acc":"#C8783C","acc2":"#4E6E5D"},"font":"мек хуманистичен сериф + заоблен безсерифен","comp":"снимка с топла светлина, заоблен панел с текста, малки икони за удобствата","dens":"ниска–средна","keep":["човек или следа от човек в кадъра","до пет икони за удобства","топла светлина във всички кадри"],"avoid":["празни стаи без живот","студено синьо","дълги списъци с екстри"],"demo":{"t":"Закуска до морето","k":"9,4","s":""}},{"id":"hotel-lux","n":"Премиум хотел","lay":"goldeditorial","br":["ho","re"],"d":"Слонова кост и злато, списъчна елегантност.","pal":{"bg":"#F7F3EC","ink":"#1D1B17","mut":"#8C8578","acc":"#B08D3F","acc2":"#2C3B35"},"font":"висок сериф за заглавия, тънък безсерифен за детайлите","comp":"асиметрична композиция, едър кадър вдясно, кратък лид вляво, златна линия","dens":"ниска","keep":["едно обещание на слайд","злато само за разделителите","широки полета"],"avoid":["много шрифтови размери","плътен фон под текста","стокови снимки с усмихнати модели"],"demo":{"t":"Една нощ, която се помни","k":"4 зали","s":""}},{"id":"local-heritage","n":"Локален характер","lay":"collage","br":["ho","re","gen"],"d":"Хартия, печати и местни детайли — автентичност.","pal":{"bg":"#F3EADA","ink":"#39312A","mut":"#8B7B68","acc":"#A8432E","acc2":"#4B6B4A"},"font":"ръчен акцент за подзаглавия + класически текстов шрифт","comp":"слоеве хартия, малки кадри като залепени, печат или знак в ъгъла","dens":"средна","keep":["истински местни детайли","до три залепени елемента","еднаква хартиена текстура"],"avoid":["фалшива носталгия","изкуствено състаряване на снимки","повече от един печат"],"demo":{"t":"Мястото има история","k":"","s":""}},{"id":"report-min","n":"Документален минимум","lay":"memo","br":["adm","it"],"d":"Черно на бяло, съвършени таблици — за одит и отчет.","pal":{"bg":"#FFFFFF","ink":"#111111","mut":"#666666","acc":"#1C4E9A","acc2":"#B00020"},"font":"един безсерифен шрифт в три размера","comp":"заглавие, тънка линия, текст в една колона или таблица, номер на страница","dens":"висока","keep":["подравнени десетични числа","еднакви полета на всяка страница","подзаглавия, които казват извода"],"avoid":["цветни фонове","икони","подчертаване вместо получер шрифт"],"demo":{"t":"Отчет за третото тримесечие","k":"","s":""}},{"id":"nordic","n":"Скандинавски корпоративен","lay":"organic","br":["adm","ho"],"d":"Меки неутрални тонове, спокойствие, човешки тон.","pal":{"bg":"#F7F4EF","ink":"#243555","mut":"#7E8B7A","acc":"#A3B18A","acc2":"#C8783C"},"font":"тънък модерен безсерифен","comp":"органични форми, малко елементи, снимка на хора в работа, много въздух","dens":"ниска","keep":["две-три меки форми","тон на разговор, не на заповед","едно изречение на мисъл"],"avoid":["корпоративен жаргон","плътни блокове текст","резки контрасти"],"demo":{"t":"Какво се променя за вас","k":"","s":""}},{"id":"minimal","n":"Минимален фокус","lay":"bigword","br":["gen","it","adm"],"d":"Една дума, едно число, 70% празно пространство.","pal":{"bg":"#FFFFFF","ink":"#111827","mut":"#9CA3AF","acc":"#B77731","acc2":"#111827"},"font":"много едър безсерифен, една-единствена дума","comp":"една дума или число в центъра, малък ред под него","dens":"много ниска","keep":["до седем думи на слайд","еднакво положение на думата","бял фон"],"avoid":["списъци","графики","две послания на слайд"],"demo":{"t":"","k":"ЕДНО","s":"ПОСЛАНИЕ НА СЛАЙД"}}];
+var CL_TYPES=[{"id":"it-demo","n":"Демонстрация на софтуерен продукт","br":"it","d":"пред клиент, който още не е решил","slides":"8–12","s":["работният ден на клиента днес и къде боли","обещанието в едно изречение","демонстрация: един реален сценарий от край до край","какво се променя в числа (време, грешки, разходи)","внедряване: срок, усилие от страна на клиента, обучение","сигурност и данни","цена и модел на лицензиране","следваща стъпка: пилот с ограничен обхват"],"r":["демонстрирай един сценарий докрай, не десет функции по малко","всеки екран показва действие, не настройки","говори за роля и задача, не за модули"],"m":["време за изпълнение на задачата преди и след","брой стъпки или кликове","срок за внедряване в седмици","очакван ефект за първите 90 дни"],"p":["обиколка на всички менюта вместо един завършен сценарий","демонстрация с данни на друг клиент","обещание за функция, която още не е готова"],"st":"ui-product","lg":"backward"},{"id":"it-arch","n":"Техническа архитектура пред нетехническо ръководство","br":"it","d":"решение, бюджет или риск, обяснени без жаргон","slides":"8–10","s":["какво решение се иска от ръководството","системата днес в една схема с не повече от седем кутии","къде е тясното място","предлаганата промяна и защо точно тя","какво става, ако не я направим","цена, срок и хора","рискове и как ги управляваме","искане и следващи стъпки"],"r":["максимум седем елемента в схемата","всеки технически термин има обяснение при първа поява","парите и рискът са на отделен слайд, не в схемата"],"m":["време на престой (downtime) днес","разходи за поддръжка годишно","срок на миграцията","натоварване в пикови часове"],"p":["пълна архитектурна диаграма с 40 елемента","жаргон без превод","техническа красота вместо бизнес ефект"],"st":"blueprint","lg":"systems"},{"id":"it-offer","n":"Оферта по техническо задание","br":"it","d":"отговор на RFP или тръжна процедура","slides":"10–14","s":["разбиране на задачата с думите на възложителя","обхват: какво влиза и какво не","подход и методология по етапи","екип и роли с реален опит","график с контролни точки","цена и какво включва","рискове и мерки","защо нас: три доказуеми причини","следваща стъпка"],"r":["отговори на всяко изискване от заданието, в неговия ред","никакво обещание без доказателство","ясно разграничение между включено и допълнително"],"m":["човекодни по етапи","срок до първия работещ резултат","гаранционен срок и ниво на поддръжка"],"p":["общи приказки за иновации вместо отговор на заданието","скрити допълнителни разходи","копиран текст от друга оферта"],"st":"consult","lg":"decision"},{"id":"it-post","n":"Анализ на инцидент","br":"it","d":"какво се случи, защо и какво променяме","slides":"7–10","s":["какво се случи, с времева линия в минути","кого и как засегна","непосредствена причина","основна причина (системна, не човек)","какво сработи добре","мерки с отговорници и срокове","как ще проверим, че не се повтаря"],"r":["без имена на виновни — говори за процеси и системи","времевата линия е факт, анализът е отделно","всяка мярка има отговорник и дата"],"m":["време до откриване и до възстановяване","брой засегнати потребители или заявки","загубени данни или транзакции"],"p":["търсене на виновник","мерки без срок","смесване на факти с предположения"],"st":"report-min","lg":"evidence"},{"id":"it-road","n":"Продуктова пътна карта","br":"it","d":"накъде отива продуктът и защо в този ред","slides":"9–12","s":["къде сме днес в едно число","какво научихме от потребителите","тема на следващите месеци","какво правим сега, после и по-късно","какво съзнателно не правим","от какво зависи планът","как ще измерим успеха"],"r":["три хоризонта, без точни дати в далечния","всяка тема тръгва от нужда на потребителя","„няма да правим“ е задължителен слайд"],"m":["активни потребители или използване на ключова функция","време до доставка на предишните обещания","дял на поддръжката спрямо новото развитие"],"p":["дати, които екипът не е потвърдил","списък от функции без тема","пътна карта без приоритети"],"st":"swiss","lg":"backward"},{"id":"it-ai","n":"Внедряване на AI в работен процес","br":"it","d":"пилот с ограничена задача и ясна мярка","slides":"10–12","s":["процесът днес, стъпка по стъпка","къде губим време или качество","идея за пилот с една ограничена задача","данни: какви, чии, къде стоят","човешки контрол: кой проверява и кога","мерки за успех и праг за спиране","разходи и ресурс","план за 30, 60 и 90 дни"],"r":["пилотът започва с малка проверима задача","посочи поименно роля, която проверява резултата","без лични и поверителни данни в публични AI системи"],"m":["време за задачата преди и след","дял на резултатите, които минават проверка без корекция","разход на месец"],"p":["AI без собственик на процеса","пилот без критерий за спиране","обещание за спестени хора вместо за спестено време"],"st":"tech-dark","lg":"firstp"},{"id":"it-sec","n":"Киберсигурност пред ръководство","br":"it","d":"рискът, преведен на езика на бизнеса","slides":"8–11","s":["какво защитаваме и колко струва, ако спре","три реалистични сценария на провал","къде сме уязвими днес","какво вече работи","предлагани мерки по приоритет","цена на мерките срещу цена на инцидента","какво искаме да одобрите"],"r":["говори за последствия за бизнеса, не за технологии","без плашене с чужди случаи без източник","мерките са подредени по съотношение ефект и цена"],"m":["време за възстановяване след срив","дял на системите с резервно копие и тест на възстановяване","брой потребители с повишени права"],"p":["технически одитен доклад, представен като презентация","страх без план","всички мерки с еднакъв приоритет"],"st":"dark-gold","lg":"inversion"},{"id":"it-migr","n":"Миграция или подмяна на система","br":"it","d":"защо сменяме, какво рискуваме и как минаваме","slides":"9–12","s":["защо сегашната система ни спира","какво търсим от новата","избраният вариант и отхвърлените","план за преминаване по етапи","данни: какво мигрира и какво остава","какво правим, ако се наложи връщане назад","обучение на хората","срок, цена, отговорници"],"r":["винаги показвай план за връщане назад","етапите са с проверими резултати","хората и обучението са част от плана, не бележка"],"m":["обем данни за мигриране","прозорец на престой","паралелен период в седмици"],"p":["миграция в един скок","подценено обучение","стара система, изключена преди проверката"],"st":"blueprint","lg":"problem"},{"id":"re-build","n":"Жилищна сграда пред купувачи","br":"re","d":"проектът, мястото и животът в него","slides":"10–14","s":["мястото: квартал, достъп, какво има наоколо","идеята на сградата в едно изречение","визуализации на фасадата и общите части","разпределения и площи по типове апартаменти","какво е включено в цената и какво не","етап на строителство и срок до завършване","строител, надзор и гаранции","начин на плащане и следваща стъпка"],"r":["всяка визуализация е отбелязана като визуализация, не като снимка","площите са с ясно разграничение застроена и чиста площ","сроковете са посочени с етап, не с обещание"],"m":["обща и чиста квадратура по тип","цена на квадратен метър","етап на строителство и очакван акт","брой свободни апартаменти по етажи"],"p":["визуализации, представени като готов обект","скрити такси за общи части и паркомясто","обещан срок без условие"],"st":"archi-photo","lg":"story"},{"id":"re-inv","n":"Инвестиционен проект пред инвеститор","br":"re","d":"парцел, модел, възвръщаемост и риск","slides":"11–15","s":["възможността в едно изречение","мястото и защо то","пазарът: търсене, сравними обекти, цени","концепция и програма на проекта","разрешителни и етап на процедурите","разходен модел и график на плащанията","приходен модел и сценарии","рискове и как се покриват","искане: сума, условия, употреба на средствата"],"r":["три сценария: предпазлив, основен, добър","всяко допускане е видимо и обосновано","сравнимите обекти са с източник и дата"],"m":["цена за придобиване и строителство на кв. м","очаквана продажна цена и срок на разпродажба","вътрешна норма на възвръщаемост и срок на връщане","дял на собствени и привлечени средства"],"p":["един оптимистичен сценарий","допускания, скрити в таблица","пазарни данни без източник и година"],"st":"estate-lux","lg":"evidence"},{"id":"re-list","n":"Представяне на конкретен имот","br":"re","d":"един имот, един силен кадър, едно решение","slides":"7–10","s":["най-силният кадър и адресът в едно изречение","за кого е този имот","разпределение и площи","три отличителни предимства","район: транспорт, училища, услуги","състояние, поддръжка, разходи","цена, условия и какво следва"],"r":["най-силният кадър е първи","до три предимства, всяко проверимо","недостатъците не се скриват, а се поставят в контекст"],"m":["площ и цена на квадратен метър","етаж, изложение, година на строителство","месечни разходи за поддръжка"],"p":["двайсет снимки без ред","описания от типа „уникален шанс“","липсваща информация за тежести и документи"],"st":"estate-lux","lg":"peak"},{"id":"re-owner","n":"Пред собственик: защо да работи с нас","br":"re","d":"брокерско представяне за възлагане","slides":"8–11","s":["какво знаем за имота след оглед","реалната пазарна картина с данни","какво ще направим: подготовка, снимки, канали","план за срок и очаквани огледи","как договаряме и защитаваме интереса на собственика","какво искаме от собственика","нашите резултати в този район","условия и подпис"],"r":["честна оценка, дори когато е по-ниска от очакваното","плана с конкретни канали и срокове","собственикът вижда какво точно получава за комисионата"],"m":["сравними сделки за последните месеци","среден срок до сделка в района","брой огледи до оферта"],"p":["завишена оценка, за да се вземе имотът","общи обещания за реклама","без яснота кой плаща какво"],"st":"consult","lg":"problem"},{"id":"re-perm","n":"Пред институция или общност","br":"re","d":"градоустройство, процедура или обществено обсъждане","slides":"8–12","s":["какво се предлага, с едно изречение и една схема","правно основание и действащи устройствени показатели","съответствие с изискванията, точка по точка","въздействие: трафик, паркиране, озеленяване, инфраструктура","какво печели районът","мерки за намаляване на неудобствата","етапи на процедурата и срокове"],"r":["езикът е точен и проверим, без рекламни думи","показателите се дават с нормата до тях","възраженията се изброяват и получават отговор"],"m":["плътност и интензивност на застрояване","брой паркоместа спрямо норматив","площ озеленяване","очакван трафик в пиков час"],"p":["рекламен тон пред институция","премълчани неудобства за съседите","числа без позоваване на нормата"],"st":"blueprint","lg":"evidence"},{"id":"re-yield","n":"Доходност и управление на имот","br":"re","d":"колко носи имотът и какво го променя","slides":"8–11","s":["имотът и моделът на използване","приходи: наем, заетост, сезонност","разходи: поддръжка, данъци, управление, ремонти","нетна доходност и срок на връщане","сравнение с други варианти","рискове: празни месеци, лоши наематели, ремонти","препоръка и условие за преразглеждане"],"r":["брутна и нетна доходност са ясно разделени","включи празни месеци в сметката","всички варианти по еднакви критерии"],"m":["месечен наем и заетост в проценти","годишни разходи по пера","нетна доходност в проценти","разход за основен ремонт на период"],"p":["брутна доходност, представена като нетна","пропуснати данъци и такси","100% заетост в сметките"],"st":"data-board","lg":"decision"},{"id":"re-stage","n":"Етап на строителство","br":"re","d":"напредък пред клиенти, надзор или инвеститор","slides":"7–10","s":["къде сме спрямо плана, в едно изречение","изпълнено от предходния отчет","снимки от обекта с дата","отклонения и причини","какво следва до следващия отчет","решения, които са ни нужни сега","актуален срок"],"r":["всяка снимка е с дата и място","отклоненията се показват първи, не последни","един ясен актуален срок, не три различни"],"m":["процент завършеност по етапи","дни отклонение от графика","разход спрямо бюджет до момента"],"p":["само хубави кадри","нов срок без обяснение за стария","технически подробности вместо отговор на въпроса кога"],"st":"floorplan","lg":"backward"},{"id":"re-area","n":"Представяне на район или квартал","br":"re","d":"мястото като аргумент за покупка","slides":"8–11","s":["характерът на района в едно изречение","как се живее тук през деня и вечерта","транспорт и времена до ключови точки","образование, здраве, услуги","зелени площи и спорт","какво се строи наоколо и какво значи то","цени и тенденция","за кого е подходящ районът"],"r":["времената за достъп са измерени, не предполагаеми","показвай и това, което предстои да се строи","без обещания за бъдещи обекти без решение"],"m":["време до центъра в пиков час","цена на кв. м и промяна за последната година","брой училища и детски градини в радиус"],"p":["снимки от друг квартал","предполагаеми бъдещи метростанции","премълчани шумни съседства"],"st":"local-heritage","lg":"story"},{"id":"ho-ota","n":"Пред туроператор или платформа","br":"ho","d":"защо да продават точно вашия хотел","slides":"9–12","s":["хотелът в едно изречение: за кого и защо","локация и времена до летище, плаж, център","стаи: типове, брой, капацитет, какво включват","храна, напитки и допълнителни услуги","доказателства: оценки, повторни гости, сертификати","сезони, капацитет и свободни периоди","условия: цени, квоти, анулации, комисиона","какво искаме: договор, период, обем"],"r":["оценките са с платформа, брой отзиви и дата","капацитетът е по тип стая, не общо","условията са пълни, включително анулации"],"m":["брой стаи по тип и максимален капацитет","средна оценка и брой отзиви","заетост по сезони в проценти","време до летище и до плаж в минути"],"p":["снимки без хора и без мащаб","обещан капацитет, който не може да се осигури","премълчан ремонт или строеж наблизо"],"st":"hotel-warm","lg":"evidence"},{"id":"ho-mice","n":"MICE и корпоративни събития","br":"ho","d":"оферта за конференция, тиймбилдинг или сватба","slides":"9–12","s":["събитието, както го е описал клиентът","зали: площ, капацитет по подредби, височина","техника и свързаност","настаняване за групата и трансфери","кетъринг: варианти на меню и режими на хранене","примерна програма на деня","цена по пера и какво е включено","отговорник от наша страна и следваща стъпка"],"r":["капацитетът на залата се дава по подредба: театрална, училищна, П-образна","дай един пълен примерен ден, не общ списък","всяка цена е с условие за брой участници"],"m":["площ и капацитет на всяка зала","брой стаи, запазени за групата","цена на участник на ден","скорост на интернет и брой едновременни връзки"],"p":["капацитет само в едно число","липсващ план за лошо време при външни събития","оферта без отговорно лице"],"st":"hotel-lux","lg":"backward"},{"id":"ho-rev","n":"Сезонна стратегия и цени","br":"ho","d":"вътрешно решение за ценообразуване и канали","slides":"9–12","s":["къде сме спрямо миналия сезон","заетост, средна цена и приход на стая по месеци","канали: дял, цена и комисиона по канал","конкурентна картина","предложени ценови промени по периоди","ефект при три сценария","рискове и праг за връщане назад","решения, които искаме днес"],"r":["винаги показвай трите величини заедно: заетост, средна цена и приход на стая","сравнявай със същия период на миналата година","всяка промяна има период на изпитване и мярка"],"m":["заетост в проценти по месеци","средна цена на стая","приход на налична стая","дял на директните резервации"],"p":["гонене на заетост за сметка на цената","сравнение с различен период","решения без период на изпитване"],"st":"data-board","lg":"decision"},{"id":"ho-small","n":"Малък семеен хотел: профил и отличие","br":"ho","d":"защо гостът избира вас, а не голям хотел","slides":"8–11","s":["историята на мястото и на семейството","за кого е този хотел и за кого не е","какво правим различно: три конкретни неща","стаите и общите пространства","закуската и местните продукти","какво може да се прави наоколо","гласът на гостите","как се резервира директно"],"r":["конкретни детайли вместо общи думи като уют и комфорт","честно за това какво няма хотелът","местните партньори се посочват поименно"],"m":["брой стаи и максимален брой гости","дял на повторните гости","средна оценка и брой отзиви"],"p":["имитация на езика на големите вериги","обещание за всичко за всеки","снимки отпреди десет години"],"st":"local-heritage","lg":"story"},{"id":"ho-reno","n":"Обновяване пред собственик","br":"ho","d":"какво ремонтираме, кога и какво носи","slides":"9–12","s":["състояние днес с факти и снимки","какво казват гостите в отзивите","обхват на обновяването по приоритет","визия за резултата","инвестиция по пера","график и как работим през сезона","очакван ефект върху цена и заетост","решение, което искаме"],"r":["приоритет по ефект върху преживяването на госта и цената","покажи вариант минимум и вариант пълен","ремонт в сезон се планира с въздействие върху гостите"],"m":["инвестиция на стая","очаквано повишение на средната цена","срок на възвръщане в сезони","дни извън експлоатация"],"p":["ремонт, започнат без график за сезона","лукс, който гостът не плаща","пропуснати бани и легла за сметка на фасадата"],"st":"archi-photo","lg":"decision"},{"id":"ho-staff","n":"Стандарти за обслужване","br":"ho","d":"обучение на персонала по конкретни ситуации","slides":"10–14","s":["какво ще можем след обучението","пътят на госта от резервация до заминаване","стандартът в три ключови момента","езикът: какво казваме и какво не","трудните ситуации: оплакване, забавяне, претъпкано","ролеви упражнения","какво правим при проблем, който не можем да решим сами","кратък списък за всеки ден"],"r":["всяко правило се показва с реплика, която може да се повтори","поне три ролеви упражнения","без обвинителен тон към персонала"],"m":["време за настаняване","време за отговор на оплакване","оценка за обслужване в отзивите"],"p":["списък от забрани без примери","обучение без упражнение","стандарт, който не е по силите на екипа в пиков ден"],"st":"nordic","lg":"backward"},{"id":"ho-bank","n":"Хотелски проект пред банка или инвеститор","br":"ho","d":"финансиране на нов хотел или разширение","slides":"12–16","s":["проектът в едно изречение","мястото, достъпът и сезонността","пазар и конкуренция с данни","концепция: категория, стаи, услуги","инвестиция по пера и график","приходен модел по сезони с три сценария","оперативни разходи и персонал","обезпечения и собствено участие","рискове и мерки","искане и условия"],"r":["моделът е по месеци, не само годишно","сезонността е видима в паричния поток","всяко пазарно твърдение е с източник и година"],"m":["инвестиция на стая","прогнозни заетост, средна цена и приход на стая по сезони","оперативна печалба преди наем и амортизация","срок на връщане и покритие на дълга"],"p":["годишни средни стойности при силна сезонност","разходи за персонал по летни ставки за цялата година","пренесен модел от друга дестинация"],"st":"dark-gold","lg":"evidence"},{"id":"ho-guest","n":"Преживяването на госта","br":"ho","d":"вътрешен анализ по пътя на госта","slides":"9–12","s":["кой е нашият гост: два реални профила","пътят на госта по етапи","моментите, които решават оценката","къде губим точки днес, с цитати от отзиви","три промени, които можем да направим веднага","три, които искат инвестиция","как ще измерим промяната"],"r":["цитатите от отзиви са кратки и анонимни","разделяй това, което зависи от хора, от това, което зависи от сградата","всяка промяна има отговорник"],"m":["оценка по категории в платформите","дял на отзивите с оплакване по тема","дял на повторните гости"],"p":["обобщения без конкретни отзиви","всички проблеми, обяснени с липса на персонал","промени без отговорник"],"st":"hotel-warm","lg":"story"},{"id":"ad-board","n":"Доклад пред ръководство","br":"adm","d":"решение, което искате от борда или управителя","slides":"8–12","s":["решението, което искаме, в едно изречение","защо сега","три ключови факта или числа","варианти и препоръка","рискове и управление","искане и следващи стъпки с отговорници"],"r":["първият слайд казва какво решение се очаква","всяко заглавие е извод","до три числа на слайд с период и източник"],"m":["ефект върху приходи или разходи","срок за изпълнение","нужен ресурс в хора и пари"],"p":["доклад за свършена работа вместо искане за решение","подробности преди извода","варианти без препоръка"],"st":"consult","lg":"pyramid"},{"id":"ad-kpi","n":"Отчет по показатели","br":"adm","d":"цели, резултати, отклонения, действия","slides":"8–12","s":["цели за периода","табло с показателите","резултати спрямо целите","отклонения","причини","действия с отговорници и срокове"],"r":["мерна единица, период и източник на всяка графика","една графика на слайд","лошите новини не се крият"],"m":["изпълнение на целите в проценти","промяна спрямо предходния период","три водещи и три изоставащи показателя"],"p":["графики без оси и единици","обяснения вместо причини","действия без срок"],"st":"data-board","lg":"evidence"},{"id":"ad-strategy","n":"Стратегия и приоритети","br":"adm","d":"визия, приоритети, ресурси, план","slides":"12–16","s":["контекст и промени в средата","визия","измерими цели","приоритети и какво спираме","ресурси","рискове","пътна карта с отговорници и срокове"],"r":["всеки приоритет има отговорник и срок","задължителен слайд „какво няма да правим“","пътна карта, а не списък с желания"],"m":["цели по години с мерни единици","нужен бюджет по приоритети","индикатори за ранно предупреждение"],"p":["десет приоритета","визия без числа","план без ресурс"],"st":"swiss","lg":"systems"},{"id":"ad-decision","n":"Сравнение и решение","br":"adm","d":"избор между доставчици, оферти или варианти","slides":"7–10","s":["решението, което трябва да вземем","критерии и тежести","вариантите","сравнителна матрица","компромиси и рискове","препоръка","условие за преразглеждане"],"r":["всички варианти по едни и същи критерии","неизвестното остава неизвестно","фактите, допусканията и предложението са разделени"],"m":["обща цена за срока на ползване","срок за въвеждане","оценка по всеки критерий"],"p":["критерии, нагодени към предпочитан вариант","само цена като критерий","скрити разходи за поддръжка"],"st":"consult","lg":"decision"},{"id":"ad-proposal","n":"Проектно предложение","br":"adm","d":"за клиент, институция или партньор","slides":"10–14","s":["нужда на възложителя","цел и очаквани резултати","подход и методология","график","екип и роли","бюджет","рискове и мерки","следваща стъпка"],"r":["резултатите са измерими","графикът е реалистичен","без чужди лога и имена без разрешение"],"m":["резултати с мерни единици","бюджет по дейности","срок по етапи"],"p":["методология без връзка със задачата","бюджет без разбивка","обещания без капацитет"],"st":"corp-brand","lg":"backward"},{"id":"ad-kickoff","n":"Стартова среща на проект","br":"adm","d":"цел, обхват, роли, правила","slides":"8–10","s":["защо правим проекта","обхват: какво влиза и какво не","роли и отговорности","график и етапи","начин на работа и комуникация","рискове","първите три стъпки"],"r":["една страница за ролите","ясно „извън обхвата“","всяка стъпка има собственик"],"m":["срок и контролни точки","натоварване на участниците","бюджет и резерв"],"p":["стартова среща без решение кой командва","обхват, оставен за после","твърде много участници без роля"],"st":"corp-brand","lg":"backward"},{"id":"ad-change","n":"Вътрешна комуникация за промяна","br":"adm","d":"какво се променя и какво значи за хората","slides":"7–10","s":["какво се променя","защо","какво означава за всеки екип","кога и как","подкрепа и обучение","въпроси и отговори"],"r":["честен тон без корпоративен жаргон","конкретни дати","място за въпроси"],"m":["дати на етапите","брой засегнати служители по екипи","часове обучение"],"p":["новина за промяна, пусната без отговори","обещание, че нищо няма да се промени","липсващ канал за въпроси"],"st":"nordic","lg":"systems"},{"id":"ad-train","n":"Вътрешно обучение и онбординг","br":"adm","d":"знания и умения за екипа","slides":"10–15","s":["какво ще можем след обучението","контекст","ключови понятия, по едно на слайд","пример от нашата работа","практическа задача","често срещани грешки","обобщение и следващ ход"],"r":["едно понятие на слайд","поне една практическа задача","кратък и достъпен език"],"m":["продължителност по модули","брой упражнения","начин на проверка на наученото"],"p":["теория без пример от фирмата","обучение без практика","твърде много съдържание за времето"],"st":"nordic","lg":"backward"},{"id":"gen-sales","n":"Продажбена оферта","br":"gen","d":"от болката на клиента до следваща стъпка","slides":"8–10","s":["болката на клиента с неговите думи","цената на бездействието","решение","доказателство: казус, данни, демонстрация","оферта и условия","ясна следваща стъпка"],"r":["една централна кука","без обещания, които не можем да докажем","клиентът е героят, не компанията"],"m":["ефект в пари или време","срок за въвеждане","цена и условия"],"p":["разказ за фирмата в първите пет слайда","оферта без следваща стъпка","доказателство без число"],"st":"corp-brand","lg":"problem"},{"id":"gen-case","n":"Клиентски казус","br":"gen","d":"предизвикателство, подход, измерен резултат","slides":"7–9","s":["контекст на клиента","предизвикателството","нашият подход","резултатът с числа","какво научихме","как това важи за вас"],"r":["резултатите са измерени, не предполагаеми","разрешение от клиента за име и данни","без поверителна информация"],"m":["изходно и крайно състояние","период на измерване","ефект в проценти и в абсолютна стойност"],"p":["казус без разрешение","резултат без изходна точка","разказ само за успеха"],"st":"archi-photo","lg":"evidence"},{"id":"gen-keynote","n":"Конференция и ключово слово","br":"gen","d":"една голяма идея, силен образ","slides":"12–18","s":["кука: въпрос, история или число","проблемът","идеята","доказателство","как се прилага","призив"],"r":["само една централна идея","до десет думи на слайд","не се чете от слайдовете"],"m":["едно запомнящо се число","една история с име и място","едно действие за публиката"],"p":["реклама на фирмата вместо идея","слайдове с текст за четене","три идеи наведнъж"],"st":"minimal","lg":"peak"},{"id":"gen-invest","n":"Инвеститорска презентация","br":"gen","d":"модел, пазар, тракция и искане","slides":"10–14","s":["проблем","решение","пазар и клиент","бизнес модел","тракция и доказателства","конкуренция","екип","финанси и допускания","искане и употреба на средствата"],"r":["всяко число е проверимо и с източник","допусканията са видими","без прогнози, представени като факти"],"m":["приход и растеж","разход за привличане на клиент и стойност на клиента","месечен разход и запас от месеци","искана сума и за какво"],"p":["пазар, изчислен отгоре надолу без обосновка","конкуренти, обявени за несъществуващи","прогноза с хокейна тояга без основание"],"st":"dark-gold","lg":"evidence"}];
+var CL_LOGIC=[{"id":"none","n":"По протокола на типа","d":"без допълнителна логика","r":[]},{"id":"pyramid","n":"Отговорът първо","d":"извод, после аргументи и данни","r":["започни с основния извод в едно изречение","групирай аргументите в три независими опори","всяка опора има свои данни","без повторения между опорите"]},{"id":"backward","n":"От резултата назад","d":"планиране от действието на аудиторията","r":["опиши какво аудиторията трябва да реши или направи след презентацията","определи наблюдаем знак за този резултат","остави само съдържанието, което води към него"]},{"id":"evidence","n":"Твърдение и доказателство","d":"тезите според силата на доказателствата","r":["за всяко твърдение посочи източник и дата или „няма данни“","раздели данни, интерпретация и препоръка","покажи поне едно противоречащо данно или алтернативно обяснение","изводът е с подходяща степен на увереност"]},{"id":"problem","n":"Проблем, решение, проверка","d":"около конкретна нужда","r":["проблемът от гледната точка на аудиторията","последици с факти, без преувеличение","раздели симптомите от причините","решение, стъпки, ресурси","критерий за успех и следващо действие"]},{"id":"decision","n":"Сравнение и решение","d":"явни критерии и компромиси","r":["реални варианти и ограничения","критерии с тежести","еднакво сравнение за всички","компромиси и чувствителност към допусканията","препоръка и условие за преразглеждане"]},{"id":"firstp","n":"Първи принципи","d":"решение от проверени основи","r":["точен проблем и измерим резултат","раздели факти, допускания и ограничения","разложи на основни елементи","изгради решение и сравни поне две възможности","посочи най-малкия тест, който би го опровергал"]},{"id":"systems","n":"Системно мислене","d":"участници, зависимости, обратни връзки","r":["граница на системата и участници","ресурси, действия, резултати и забавени ефекти","наблюдавана връзка не е доказана причинност","обратна връзка и възможен нежелан ефект","намеса и индикатор за проверка"]},{"id":"inversion","n":"Инверсия","d":"какво би провалило плана","r":["опиши сценарий на провал","изброй причините за него","обърни ги в мерки за предотвратяване","покажи ги като контролен списък"]},{"id":"story","n":"Трансформация","d":"състояние преди, пречка, състояние след","r":["покажи изходното състояние с конкретни детайли","назови пречката","покажи промяната и какво я причини","завърши с какво значи това за аудиторията"]},{"id":"peak","n":"Връх и край","d":"най-силният момент и финалът се помнят","r":["планирай един ясен връх: най-силното число, история или демонстрация","последният слайд е конкретен, не „Благодаря“","между тях редувай напрежение и облекчение"]}];
+var CL_LENS=[{"id":"answer","n":"Отговорът първо","f":"разбиране","d":"Заетите хора искат извода преди подробностите.","u":"Всеки слайд започва със заглавие-извод; аргументите се групират под него без припокриване."},{"id":"load","n":"Когнитивно натоварване","f":"разбиране","d":"Работната памет е малка; излишното пречи на разбирането.","u":"Един нов елемент на слайд, без декоративен шум; сложното се разделя на стъпки."},{"id":"dual","n":"Дума и образ","f":"памет","d":"Обяснение с думи и подходящ образ се разбира и помни по-добре.","u":"Изговореното не се дублира с дълъг текст на екрана; образът обяснява, а не украсява."},{"id":"signal","n":"Сигнализиране","f":"внимание","d":"Вниманието следва контраста, размера и посоката.","u":"Само един визуален акцент на слайд показва къде да се гледа; цветът има роля, не е украса."},{"id":"chunk","n":"Групиране по три до пет","f":"памет","d":"Разбираме и помним по-лесно на малки групи.","u":"Не повече от три до пет елемента в група; дългите списъци се разделят на смислени блокове."},{"id":"framing","n":"Рамкиране","f":"решение","d":"Едно и също число звучи различно като печалба или като загуба.","u":"Покажи ключовите числа и в двете рамки; не манипулирай с формулировката."},{"id":"bounded","n":"Достатъчно добро решение","f":"решение","d":"Хората решават с ограничено време и информация.","u":"Покажи два-три реалистични варианта и критерий кога решението е достатъчно добро."},{"id":"twosys","n":"Бързо и бавно мислене","f":"внимание","d":"Слайдът се чете интуитивно за секунди; анализът иска време.","u":"Слайдът носи бързото послание; изчисленията отиват в бележките или в приложение."},{"id":"mapping","n":"Разбираем дизайн","f":"ориентация","d":"Добрият интерфейс показва къде си и какво следва.","u":"Видима карта на презентацията, последователни знаци и ясна обратна връзка при всяка секция."},{"id":"peakend","n":"Връх и край","f":"памет","d":"Опитът се помни по най-силния момент и по края.","u":"Планирай един връх и конкретен финал вместо „Благодаря за вниманието“."},{"id":"storyL","n":"Трансформация","f":"ангажиране","d":"Историята преди и след прави промяната видима.","u":"Покажи състоянието преди, пречката и състоянието след с конкретни детайли."},{"id":"trust","n":"Проверимост","f":"доверие","d":"Доверието расте, когато източниците са видими.","u":"Всяко твърдение има източник и дата; несигурното е отбелязано; няма скрити допускания."},{"id":"systemsL","n":"Обратни връзки","f":"разбиране","d":"Ефектите често идват със закъснение и се връщат обратно.","u":"Покажи връзките причина, ефект и обратна връзка и какво ще се случи след три до дванайсет месеца."},{"id":"inverse","n":"Мислене чрез провала","f":"решение","d":"По-лесно е да видим какво би се провалило.","u":"Добави слайд „как бихме се провалили“ и превърни отговорите в мерки."}];
+var CL_OUT=[{"id":"plan","n":"План слайд по слайд","t":"Върни план слайд по слайд: номер, заглавие-извод, видим текст, визуално решение, бележки за водещия."},{"id":"canvas","n":"Слайдове в Canvas","t":"Създай слайдовете в режим Canvas: 16:9, последователен дизайн по визуалния протокол, после бележки за водещия."},{"id":"html","n":"HTML презентация","t":"Създай самостоятелен HTML файл със слайдове 16:9, навигация със стрелки, без външни библиотеки, с CSS променливи за палитрата."},{"id":"pptx","n":"PowerPoint или Copilot","t":"Подготви съдържание за PowerPoint: за всеки слайд оформление, текст и бележки за водещия."},{"id":"nlm","n":"NotebookLM Studio","t":"Оформи резултата като описание за полето „Опишете набора от слайдове“ в NotebookLM Studio: брой слайдове, структура, визуален стил и правила, до 1500 знака, само от източниците в бележника."},{"id":"gamma","n":"Gamma или Canva","t":"Подготви текст за Gamma или Canva: заглавие, кратко описание на стила и карта по карта съдържание със заглавие и до три реда."},{"id":"img","n":"Промптове за изображения","t":"За всеки слайд, който се нуждае от изображение, напиши промпт в избрания визуален стил: без текст в изображението, без лога и без реални лица."},{"id":"audit","n":"Одит на съществуваща презентация","t":"Не създавай нова презентация. Прегледай моята по протоколите по-горе и върни таблица: слайд, какво работи, какво нарушава протокола, конкретна поправка. Накрая три най-важни промени."}];
+var CL_SCEN=[{"n":"Демонстрация пред клиент","h":"ИТ · един сценарий докрай","t":"it-demo","br":"it","aud":"оперативен ръководител и двама потребители","dur":"30 минути, 10 слайда","goal":"съгласие за пилот с един екип"},{"n":"Архитектура пред борда","h":"ИТ · решение и бюджет","t":"it-arch","br":"it","aud":"управител и финансов директор","dur":"20 минути, 9 слайда","goal":"одобрен бюджет за подмяна"},{"n":"AI пилот в отдел","h":"ИТ · малка задача, ясна мярка","t":"it-ai","br":"it","aud":"ръководство и ръководител на отдела","dur":"20 минути, 11 слайда","goal":"одобрение на 30-дневен пилот"},{"n":"Нова сграда пред купувачи","h":"Имоти · място, етап, цена","t":"re-build","br":"re","aud":"купувачи на оглед в шоурума","dur":"25 минути, 12 слайда","goal":"записан оглед на място и резервация"},{"n":"Проект пред инвеститор","h":"Имоти · модел и възвръщаемост","t":"re-inv","br":"re","aud":"частен инвеститор и неговият анализатор","dur":"20 минути, 14 слайда","goal":"среща за финансова проверка"},{"n":"Защо да работите с нас","h":"Имоти · възлагане от собственик","t":"re-owner","br":"re","aud":"собственик на апартамент за продажба","dur":"20 минути, 9 слайда","goal":"подписан договор за посредничество"},{"n":"Хотелът пред туроператор","h":"Хотели · капацитет и условия","t":"ho-ota","br":"ho","aud":"мениджър договори на туроператор","dur":"20 минути, 11 слайда","goal":"договор за следващия сезон"},{"n":"Сезонни цени","h":"Хотели · заетост, цена, приход","t":"ho-rev","br":"ho","aud":"собственик и ресепшън мениджър","dur":"30 минути, 11 слайда","goal":"одобрени цени по периоди"},{"n":"Малък семеен хотел","h":"Хотели · профил и отличие","t":"ho-small","br":"ho","aud":"гости и партньори онлайн","dur":"10 минути, 9 слайда","goal":"директни резервации"},{"n":"MICE оферта","h":"Хотели · зали, програма, цена","t":"ho-mice","br":"ho","aud":"HR мениджър на компания с 60 души","dur":"20 минути, 11 слайда","goal":"запитване за конкретни дати"},{"n":"Доклад пред ръководство","h":"Администрация · искане за решение","t":"ad-board","br":"adm","aud":"управител и ръководители на отдели","dur":"15 минути, 10 слайда","goal":"одобрени три мерки"},{"n":"Тримесечен отчет","h":"Администрация · показатели","t":"ad-kpi","br":"adm","aud":"ръководен екип","dur":"15 минути, 10 слайда","goal":"решение по отклоненията"},{"n":"Избор на доставчик","h":"Администрация · еднакви критерии","t":"ad-decision","br":"adm","aud":"управителен съвет","dur":"15 минути, 8 слайда","goal":"избран един вариант"},{"n":"Продажбена оферта","h":"Общи · болка, решение, стъпка","t":"gen-sales","br":"gen","aud":"собственик и финансов директор на клиента","dur":"20 минути, 9 слайда","goal":"съгласие за пилот"},{"n":"Конференция","h":"Общи · една голяма идея","t":"gen-keynote","br":"gen","aud":"професионална публика","dur":"18 минути, 16 слайда","goal":"запомнящо се послание и контакти"}];
+/* ===== Creativity LTD · рисувач на мини-слайдове (SVG, 320×180) ===== */
+function CL_SVG(s, px, big){
+  var p = s.pal, L = s.lay, W = 320, H = 180, o = [];
+  function r(x,y,w,h,f,rd,op){ o.push('<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+f+'"'+(rd?' rx="'+rd+'"':'')+(op?' opacity="'+op+'"':'')+'/>'); }
+  function c(x,y,rad,f,op){ o.push('<circle cx="'+x+'" cy="'+y+'" r="'+rad+'" fill="'+f+'"'+(op?' opacity="'+op+'"':'')+'/>'); }
+  function ln(x1,y1,x2,y2,st,sw,op){ o.push('<line x1="'+x1+'" y1="'+y1+'" x2="'+x2+'" y2="'+y2+'" stroke="'+st+'" stroke-width="'+(sw||1)+'"'+(op?' opacity="'+op+'"':'')+'/>'); }
+  function pth(d,f,st,sw,op){ o.push('<path d="'+d+'" fill="'+(f||'none')+'"'+(st?' stroke="'+st+'" stroke-width="'+(sw||1)+'"':'')+(op?' opacity="'+op+'"':'')+'/>'); }
+  function tx(x,y,t,f,sz,w,fam,an){ o.push('<text x="'+x+'" y="'+y+'" fill="'+f+'" font-size="'+sz+'" font-weight="'+(w||400)+'" font-family="'+(fam||'Arial,Helvetica,sans-serif')+'"'+(an?' text-anchor="'+an+'"':'')+'>'+t+'</text>'); }
+  /* редове текст като ленти */
+  function bars(x,y,w,n,col,gap,h){ for(var i=0;i<n;i++) r(x, y+i*(gap||7), i===n-1?w*0.62:w, h||3, col, 1.5, .55); }
+  var SER='Georgia,serif', T=s.demo||{t:'Заглавие-извод',k:'42%',s:'подзаглавие'};
+
+  r(0,0,W,H,p.bg);
+  if(L==='editorial'){ tx(22,40,T.t,p.ink,15,700,SER); ln(22,50,120,50,p.acc,2); bars(22,62,150,2,p.mut);
+    r(180,34,118,112,p.ink,4,.07); r(196,52,86,40,p.acc,3,.8); bars(196,104,86,3,p.mut); }
+  else if(L==='cards3'){ tx(20,34,T.t,p.ink,13,700,SER); bars(20,44,180,1,p.mut);
+    for(var i=0;i<3;i++){ var x=20+i*98; r(x,62,86,88,p.ink,5,.05); r(x,62,86,4,i===1?p.acc:p.mut,2); bars(x+10,80,60,3,p.mut); tx(x+10,116,['1','2','3'][i],p.acc,16,700);} }
+  else if(L==='gridbig'){ for(var g=1;g<6;g++) ln(g*53,0,g*53,H,p.mut,.5,.25);
+    tx(20,100,T.k,p.acc,52,800); bars(188,56,110,4,p.ink,9,4); tx(188,140,T.s,p.mut,9,700); }
+  else if(L==='spotlight'){ o.push('<defs><radialGradient id="sp'+s.id+'"><stop offset="0" stop-color="'+p.acc+'" stop-opacity=".30"/><stop offset="1" stop-color="'+p.bg+'" stop-opacity="0"/></radialGradient></defs>');
+    o.push('<ellipse cx="160" cy="86" rx="110" ry="70" fill="url(#sp'+s.id+')"/>');
+    pth('M160 54 L186 90 L160 126 L134 90 Z',p.acc); tx(160,152,T.t,p.ink,12,400,SER,'middle'); }
+  else if(L==='kpi'){ for(var k=0;k<4;k++){ var kx=18+k*74; r(kx,20,64,42,'#fff',4); r(kx,20,64,42,p.ink,4,.06); tx(kx+8,42,['12%','4,8','96','1,2k'][k],k===1?p.acc:p.ink,14,700); bars(kx+8,48,36,1,p.mut); }
+    r(18,72,284,92,'#fff',4); r(18,72,284,92,p.ink,4,.05);
+    var hh=[26,40,34,56,48,70,62]; for(var b=0;b<7;b++){ r(34+b*38,152-hh[b],22,hh[b],b===5?p.acc:p.mut,2,b===5?1:.45); } ln(28,152,296,152,p.mut,1,.6); }
+  else if(L==='darknet'){ var nodes=[[70,60],[130,110],[190,52],[240,104],[110,150],[260,44]];
+    for(var e=0;e<nodes.length;e++){ for(var f2=e+1;f2<nodes.length;f2++){ if((e+f2)%3) continue; ln(nodes[e][0],nodes[e][1],nodes[f2][0],nodes[f2][1],p.acc,.8,.45);} }
+    for(var n2=0;n2<nodes.length;n2++) c(nodes[n2][0],nodes[n2][1],n2===1?9:4,n2===1?p.acc:p.ink,n2===1?1:.65);
+    c(130,110,16,p.acc,.18); tx(20,166,T.t,p.ink,11,700); }
+  else if(L==='device'){ r(24,26,196,126,p.ink,6,.06); r(24,26,196,14,p.ink,6,.12); c(34,33,2.5,p.mut); c(43,33,2.5,p.mut);
+    r(34,50,78,92,p.acc,3,.14); bars(122,52,86,5,p.mut); r(122,122,56,14,p.acc,3);
+    c(246,66,4,p.acc); ln(224,66,242,66,p.acc,1); bars(254,60,52,2,p.mut);
+    c(246,122,4,p.acc2); ln(224,122,242,122,p.acc2,1); bars(254,116,52,2,p.mut); }
+  else if(L==='blueprint'){ for(var gx=0;gx<=W;gx+=16) ln(gx,0,gx,H,p.ink,.4,.14);
+    for(var gy=0;gy<=H;gy+=16) ln(0,gy,W,gy,p.ink,.4,.14);
+    r(48,46,80,44,'none'); pth('M48 46h80v44h-80z',null,p.ink,1.2);
+    pth('M176 46h96v26h-96z',null,p.ink,1.2); pth('M176 92h96v38h-96z',null,p.acc,1.2);
+    ln(128,68,176,68,p.acc,1.2); ln(88,90,88,130,p.ink,1,.8); ln(80,130,96,130,p.ink,1,.8);
+    tx(50,38,'A',p.mut,8,700); tx(178,38,'B',p.mut,8,700); r(234,138,70,26,p.ink,2,.12); bars(240,146,56,2,p.ink,6,2); }
+  else if(L==='photopanel'){ o.push('<defs><linearGradient id="sky'+s.id+'" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="'+p.acc2+'" stop-opacity=".5"/><stop offset="1" stop-color="'+p.acc+'" stop-opacity=".25"/></linearGradient></defs>');
+    r(0,0,206,H,'url(#sky'+s.id+')'); r(28,70,42,110,p.ink,1,.72); r(78,46,54,134,p.ink,1,.84); r(140,88,44,92,p.ink,1,.6);
+    for(var w1=0;w1<4;w1++) for(var w2=0;w2<3;w2++) r(86+w2*16,58+w1*26,9,13,p.bg,1,.5);
+    r(206,0,114,H,p.bg); tx(218,46,T.t,p.ink,12,700); ln(218,56,246,56,p.acc,2); bars(218,68,86,3,p.mut); tx(218,150,T.k,p.acc,15,700); }
+  else if(L==='plan'){ pth('M40 36h240v108h-240z',null,p.ink,2.4); ln(150,36,150,144,p.ink,2.4); ln(150,96,280,96,p.ink,2.4);
+    r(154,100,124,42,p.acc,1,.14); pth('M40 90h22',null,p.bg,3); pth('M40 90a12 12 0 0 1 12 12',null,p.ink,1,.7);
+    tx(62,78,'62 м²',p.mut,9,700); tx(190,124,'28 м²',p.acc,9,700);
+    ln(40,160,280,160,p.mut,.8); ln(40,156,40,164,p.mut,.8); ln(280,156,280,164,p.mut,.8); tx(160,172,'14,2 м',p.mut,8,400,null,'middle');
+    c(296,46,10,p.ink,.1); pth('M296 38l4 10h-8z',p.acc); }
+  else if(L==='luxphoto'){ o.push('<defs><linearGradient id="lx'+s.id+'" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="'+p.acc2+'" stop-opacity=".55"/><stop offset="1" stop-color="'+p.bg+'"/></linearGradient></defs>');
+    r(0,0,W,H,'url(#lx'+s.id+')'); c(252,44,14,p.acc,.5);
+    pth('M0 128h60v52h-60z M72 104h58v76h-58z M142 118h46v62h-46z M200 92h52v88h-52z M264 124h56v56h-56z',p.ink,null,0,.82);
+    r(0,126,W,54,'#000',0,.42); ln(28,140,292,140,p.acc,1,.85); tx(28,160,T.t,'#FFFFFF',13,400,SER); tx(28,173,T.s,p.acc,8,700,null); }
+  else if(L==='warmphoto'){ r(18,22,170,112,p.acc,8,.22); c(60,56,14,p.acc,.55); pth('M18 112c34-28 58-10 84-26s52 2 86 22v26h-170z',p.acc2,null,0,.45);
+    r(200,22,102,112,p.bg,8); r(200,22,102,112,p.ink,8,.06); tx(212,48,T.t,p.ink,11,700,SER); bars(212,60,74,3,p.mut);
+    for(var ic=0;ic<4;ic++){ c(30+ic*28,156,9,p.acc,.2); c(30+ic*28,156,3.5,p.acc); } tx(200,160,T.k,p.acc,13,700); }
+  else if(L==='goldeditorial'){ tx(22,52,T.t,p.ink,15,400,SER); ln(22,64,74,64,p.acc,1.6); bars(22,78,96,3,p.mut);
+    tx(22,146,T.k,p.acc,12,700,SER); r(150,18,152,144,p.acc2,2,.22); r(166,34,120,112,p.acc,2,.3); c(226,76,20,p.bg,.55); }
+  else if(L==='collage'){ r(0,0,W,H,p.bg); o.push('<g transform="rotate(-4 90 80)">'); r(30,36,100,76,p.ink,2,.75); r(36,42,88,56,p.acc,1,.45); o.push('</g>');
+    o.push('<g transform="rotate(5 210 70)">'); r(166,30,92,66,p.ink,2,.7); r(172,36,80,48,p.acc2,1,.45); o.push('</g>');
+    pth('M20 126c40-6 62 6 100 0s68-10 112-2v34h-212z',p.acc,null,0,.16);
+    c(272,128,20,p.acc,.18); c(272,128,14,'none'); pth('M272 114a14 14 0 1 1-.1 0',null,p.acc,1.2); tx(272,131,'EST',p.acc,7,700,SER,'middle');
+    tx(28,150,T.t,p.ink,11,700,SER); }
+  else if(L==='memo'){ tx(22,32,T.t,p.ink,11,700); ln(22,40,298,40,p.ink,1.2);
+    for(var row=0;row<6;row++){ var y=54+row*18; bars(22,y,96,1,p.mut,0,3); bars(140,y,52,1,p.mut,0,3); tx(298,y+3,['128','64','512','96','240','1 024'][row],row===2?p.acc:p.ink,9,row===2?700:400,null,'end'); ln(22,y+8,298,y+8,p.mut,.4,.5); }
+    tx(298,172,'стр. 3',p.mut,7,400,null,'end'); }
+  else if(L==='organic'){ pth('M24 56c0-26 26-34 52-28s48 36 26 58-78 18-78-30z',p.acc,null,0,.4);
+    pth('M186 118c-18-22 4-52 36-50s58 24 48 50-66 22-84 0z',p.acc2,null,0,.3);
+    tx(24,132,T.t,p.ink,12,400); bars(24,142,120,2,p.mut); c(250,52,10,p.acc,.5); }
+  else if(L==='bigword'){ tx(160,104,T.k,p.ink,46,800,null,'middle'); ln(126,120,194,120,p.acc,2); tx(160,142,T.s,p.mut,9,700,null,'middle'); }
+  var sz = px||160, h2 = Math.round(sz*9/16);
+  return '<svg viewBox="0 0 320 180" width="'+sz+'" height="'+h2+'" role="img" aria-label="Мини-слайд в стил '+s.n+'" xmlns="http://www.w3.org/2000/svg">'+o.join('')+'</svg>';
+}
+
+(function(){
+var root=document.getElementById('clrd'); if(!root||typeof CL_STYLES==='undefined') return;
+var $=function(id){return document.getElementById(id)};
+var st={f:'all',a:'hotel-warm',br:'ho',t:'ho-ota',c:['answer','load'],d:'none'};
+function find(a,id){for(var i=0;i<a.length;i++){if(a[i].id===id)return a[i]}return a[0]}
+function esc(x){return String(x).replace(/[&<>"]/g,function(c){return({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]})}
+function v(id){return ($(id).value||'').trim()}
+function stylePrompt(s){var p=s.pal;
+ return 'Визуален протокол на Creativity LTD — „'+s.n+'“ (ид. '+s.id+').\n'+
+ 'Палитра: фон '+p.bg+', текст '+p.ink+', приглушено '+p.mut+', акцент '+p.acc+', втори акцент '+p.acc2+'.\n'+
+ 'Шрифтове: '+s.font+'.\nКомпозиция: '+s.comp+'.\nПлътност на текста: '+s.dens+'.\n'+
+ 'Задължително: '+s.keep.join('; ')+'.\nИзбягвай: '+s.avoid.join('; ')+'.\n'+
+ 'Приложи стила върху слайд 16:9 на тема [тема]. Съдържанието се подава отделно: [HEADLINE], [SUBTITLE], [PRIMARY_SUBJECT], [ICON_SET], [METADATA].\n'+
+ 'Пълен протокол: '+CL_GH.base+'/styles/full/'+s.id+'.json';}
+
+/* --- галерия --- */
+var FILTERS=[{id:'all',n:'Всички'}].concat(CL_BRANCH.map(function(b){return {id:b.id,n:b.n}}));
+FILTERS.forEach(function(f){var b=document.createElement('button');b.type='button';b.className='chip';b.textContent=f.n;b.dataset.id=f.id;
+ b.onclick=function(){st.f=f.id;gal()};$('clrd-filters').appendChild(b)});
+function gal(){
+ var list=CL_STYLES.filter(function(s){return st.f==='all'||s.br.indexOf(st.f)>-1});
+ var g=$('clrd-gal');g.innerHTML='';
+ list.forEach(function(s){var p=s.pal,d=document.createElement('div');d.className='scard';
+  d.innerHTML=CL_SVG(s,560)+'<div class="in"><b>'+esc(s.n)+'</b><div class="d">'+esc(s.d)+'</div>'+
+   '<div class="sw"><i style="background:'+p.bg+'"></i><i style="background:'+p.ink+'"></i><i style="background:'+p.mut+'"></i><i style="background:'+p.acc+'"></i><i style="background:'+p.acc2+'"></i></div>'+
+   '<dl><dt>Шрифт</dt><dd>'+esc(s.font)+'</dd><dt>Композиция</dt><dd>'+esc(s.comp)+'</dd><dt>Подходящ за</dt><dd>'+
+     esc(s.br.map(function(x){return find(CL_BRANCH,x).n}).join(', '))+'</dd></dl>'+
+   '<div class="acts"><button class="mini" data-big="'+s.id+'">Голям изглед</button>'+
+   '<button class="mini" data-cp="'+s.id+'">Промпт</button>'+
+   '<a class="mini" href="'+CL_GH.base+'/styles/full/'+s.id+'.json" target="_blank" rel="noopener">JSON</a>'+
+   '<button class="mini" data-use="'+s.id+'">В конструктора</button></div></div>';
+  g.appendChild(d)});
+ [].forEach.call($('clrd-filters').children,function(b){b.setAttribute('aria-pressed',b.dataset.id===st.f)});
+}
+root.addEventListener('click',function(e){
+ var b=e.target.closest('[data-big],[data-cp],[data-use]'); if(!b) return;
+ if(b.dataset.big){var s=find(CL_STYLES,b.dataset.big);
+  $('clrd-dlgin').innerHTML='<h3 style="margin-top:0">'+esc(s.n)+'</h3>'+CL_SVG(s,1100)+
+   '<p style="margin-top:12px">'+esc(s.comp)+' · '+esc(s.font)+'</p>';
+  $('clrd-dlg').showModal()}
+ else if(b.dataset.cp){copy(stylePrompt(find(CL_STYLES,b.dataset.cp)),'Промптът на стила е копиран')}
+ else if(b.dataset.use){st.a=b.dataset.use;render();$('clrd-gen').scrollIntoView({behavior:'smooth',block:'start'})}
+});
+$('clrd-dlgx').onclick=function(){$('clrd-dlg').close()};
+
+/* --- конструктор --- */
+function chips(el,arr,key,multi){el.innerHTML='';arr.forEach(function(x){var b=document.createElement('button');b.type='button';b.className='chip';b.textContent=x.n;b.dataset.id=x.id;
+ b.onclick=function(){if(multi){var i=st[key].indexOf(x.id);if(i>-1)st[key].splice(i,1);else{if(st[key].length>=3)st[key].shift();st[key].push(x.id)}}else st[key]=x.id;render()};el.appendChild(b)})}
+chips($('clrd-l1'),CL_STYLES,'a');chips($('clrd-l3'),CL_LENS,'c',true);chips($('clrd-l4'),CL_LOGIC,'d');
+$('clrd-br').innerHTML=CL_BRANCH.map(function(b){return '<option value="'+b.id+'">'+esc(b.n)+'</option>'}).join('');
+function fillTypes(){var ts=CL_TYPES.filter(function(t){return t.br===st.br});
+ $('clrd-ty').innerHTML=ts.map(function(t){return '<option value="'+t.id+'">'+esc(t.n)+'</option>'}).join('');
+ if(!ts.some(function(t){return t.id===st.t})) st.t=ts[0].id;
+ $('clrd-ty').value=st.t}
+$('clrd-br').onchange=function(){st.br=this.value;fillTypes();st.t=$('clrd-ty').value;render()};
+$('clrd-ty').onchange=function(){st.t=this.value;render()};
+function warnings(){var w=[],a=st.a,t=find(CL_TYPES,st.t),c=st.c;
+ if(a==='dark-gold'&&['ad-train','ad-change','ho-staff','ho-guest'].indexOf(t.id)>-1) w.push('Тъмно злато внушава дистанция — за обучение или вътрешна промяна изберете по-човешки протокол.');
+ if((a==='minimal'||a==='tech-dark'||a==='estate-lux')&&t.m.length>3) w.push('Избраният протокол е с много ниска плътност, а структурата изисква няколко показателя. Помислете за „Табло с данни“ или „Консултантски“.');
+ if(a==='data-board'&&['gen-keynote','ho-small','re-area'].indexOf(t.id)>-1) w.push('Таблото с данни е тежко за разказ. Запазете го за един слайд с ключово число.');
+ if(c.indexOf('load')>-1&&a==='data-board') w.push('Принципът „когнитивно натоварване“ и плътното табло се дърпат в различни посоки — ограничете картите до три или четири.');
+ if(a==='floorplan'&&t.br!=='re') w.push('„План и спецификация“ е протокол за имоти. Извън този бранш обикновено не носи смисъл.');
+ return w}
+function build(){
+ var a=find(CL_STYLES,st.a),t=find(CL_TYPES,st.t),d=find(CL_LOGIC,st.d),p=a.pal,mode=$('clrd-mode').value;
+ var topic=v('clrd-topic')||'[тема]',aud=v('clrd-aud')||'[аудитория и контекст]';
+ var L=[];
+ L.push('Работи по рамката „Презентационно мислене в три слоя“ на R&D Creativity LTD (creativityltd.eu).');
+ L.push('Задача: презентация на тема „'+topic+'“. Аудитория и контекст: '+aud+'.');
+ L.push('Слоевете са независими: не смесвай стила със съдържанието и не позволявай на стила да промени смисъла.');
+ if(mode!=='light'){L.push('');L.push('ПРОТОКОЛИ В GITHUB:');
+  L.push('  визуален: '+CL_GH.base+'/styles/full/'+a.id+'.json');
+  L.push('  структура: '+CL_GH.base+'/types/full/'+t.id+'.json');
+  if(d.r&&d.r.length)L.push('  логика: '+CL_GH.base+'/logic/'+d.id+'.json');
+  L.push('  принципи: '+CL_GH.base+'/lenses.json');
+  if(mode==='full')L.push('  Ако не можеш да ги отвориш, кажи го и поискай олекотената версия.');}
+ if(mode!=='full'){
+  L.push('');L.push('СЛОЙ 1 · ВИЗУАЛЕН — '+a.n+' (ид. '+a.id+')');
+  L.push('   Палитра: фон '+p.bg+', текст '+p.ink+', приглушено '+p.mut+', акцент '+p.acc+', втори акцент '+p.acc2+'.');
+  L.push('   Шрифтове: '+a.font+'. Композиция: '+a.comp+'. Плътност: '+a.dens+'.');
+  L.push('   Функция на визуала: '+$('clrd-vf').value+'. Задължително: '+a.keep.join('; ')+'. Избягвай: '+a.avoid.join('; ')+'.');
+  L.push('');
+  L.push('СЛОЙ 2 · ИЗГРАЖДАНЕ — '+t.n+' ('+t.slides+' слайда, ид. '+t.id+')');
+  t.s.forEach(function(x,i){L.push('   '+(i+1)+'. '+x)});
+  L.push('   Правила: '+t.r.join('; ')+'.');
+  L.push('   Задължителни показатели: '+t.m.join('; ')+'.');
+  L.push('   Избягвай: '+t.p.join('; ')+'.');
+  L.push('');
+  L.push('СЛОЙ 3 · СМИСЪЛ — приложи всеки принцип видимо и посочи на кои слайдове:');
+  if(!st.c.length)L.push('   (не е избран принцип — приложи „Отговорът първо“)');
+  st.c.forEach(function(id){var x=find(CL_LENS,id);L.push('   – '+x.n+': '+x.d+' → '+x.u)});
+  if(d.r&&d.r.length){L.push('   Начин на мислене — '+d.n+':');d.r.forEach(function(x){L.push('     · '+x)})}
+ }
+ L.push('');
+ L.push('РЕД НА РАБОТА: цел → аудитория → смисъл → структура → визуален протокол → проверка. При конфликт точността и четимостта имат предимство пред стила.');
+ L.push('ФОРМАТ: за всеки слайд — номер, заглавие-извод, видим текст, визуално решение, приложен принцип, бележки за водещия.');
+ L.push('Не измисляй данни, цитати, имена и лога; несигурното маркирай [ЗА ПРОВЕРКА].');
+ L.push('');
+ L.push('НАКРАЯ: таблица за проверка по трите слоя — визуален (последователност, четимост, функция), изграждане (задължителни слайдове и показатели), смисъл (къде е приложен всеки принцип) — и списък на всичко [ЗА ПРОВЕРКА].');
+ return L.join('\n');
+}
+function render(){
+ [].forEach.call($('clrd-l1').children,function(b){b.setAttribute('aria-pressed',b.dataset.id===st.a)});
+ [].forEach.call($('clrd-l3').children,function(b){b.setAttribute('aria-pressed',st.c.indexOf(b.dataset.id)>-1)});
+ [].forEach.call($('clrd-l4').children,function(b){b.setAttribute('aria-pressed',b.dataset.id===st.d)});
+ fillTypes();
+ var a=find(CL_STYLES,st.a),t=find(CL_TYPES,st.t);
+ $('clrd-l1h').innerHTML='<b>'+esc(a.n)+'</b> — '+esc(a.comp);
+ $('clrd-l2h').innerHTML='<b>'+esc(t.n)+'</b> — '+esc(t.slides)+' слайда · задължителни показатели: '+esc(t.m.join('; '));
+ $('clrd-l3h').innerHTML=st.c.length?st.c.map(function(id){var x=find(CL_LENS,id);return '<b>'+esc(x.n)+'</b> — '+esc(x.u)}).join('<br>'):'Изберете до три принципа.';
+ var w=warnings();$('clrd-warn').hidden=!w.length;$('clrd-warn').innerHTML=w.map(esc).join('<br>');
+ $('clrd-ex').textContent='Прочети протоколите\n'+CL_GH.base+'/types/full/'+t.id+'.json\n'+CL_GH.base+'/styles/full/'+a.id+'.json\nи създай презентация по тях.';
+ var p=build();$('clrd-prompt').textContent=p;$('clrd-count').textContent=p.length+' знака';
+}
+$('clrd-lenses').innerHTML=CL_LENS.map(function(x){
+ return '<div class="card"><span class="f">'+esc(x.f)+'</span><h3>'+esc(x.n)+'</h3><p>'+esc(x.d)+'</p><p class="u">'+esc(x.u)+'</p></div>'}).join('');
+
+function toast(m){var t=$('clrd-toast');t.textContent=m||'Копирано';t.classList.add('on');setTimeout(function(){t.classList.remove('on')},1600)}
+function fb(txt){var ta=document.createElement('textarea');ta.value=txt;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(ta)}
+function copy(txt,m){if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(txt).then(function(){toast(m)},function(){fb(txt);toast(m)})}else{fb(txt);toast(m)}}
+var U={chatgpt:'https://chatgpt.com/?q=',claude:'https://claude.ai/new?q=',copilot:'https://copilot.microsoft.com/?q=',perplexity:'https://www.perplexity.ai/search?q=',gemini:'https://gemini.google.com/app'};
+function openAI(k,txt){if(k==='copy'){copy(txt);return}
+ if(k==='gemini'){copy(txt,'Копирано — поставете с Ctrl+V');window.open(U[k],'_blank','noopener');return}
+ var u=U[k]+encodeURIComponent(txt);if(u.length>7800){copy(txt,'Промптът е дълъг — копиран е, поставете го');window.open(U[k].split('?')[0],'_blank','noopener');return}
+ window.open(u,'_blank','noopener')}
+[].forEach.call(root.querySelectorAll('[data-ai]'),function(b){b.onclick=function(){openAI(b.dataset.ai,build())}});
+var ASK='Прочети страницата https://creativityltd.eu/rd-prezentacionno-mislene/ и регистъра '+CL_GH.base+'/registry.json на R&D Creativity LTD. Помогни ми да избера визуален протокол, структура и принципи за презентация на тема: ';
+[].forEach.call(root.querySelectorAll('[data-ask]'),function(b){b.onclick=function(){openAI(b.dataset.ask,ASK)}});
+$('clrd-gh').href=CL_GH.page;
+$('clrd-share').onclick=function(){copy(location.href.split('#')[0]+'#a='+st.a+'&b='+st.br+'&t='+st.t+'&c='+st.c.join(',')+'&d='+st.d,'Връзката е копирана')};
+['clrd-topic','clrd-aud','clrd-vf','clrd-mode'].forEach(function(i){$(i).addEventListener('input',render);$(i).addEventListener('change',render)});
+var m=location.hash.match(/a=([\w-]+)&b=(\w+)&t=([\w-]+)&c=([\w,]*)&d=(\w+)/);
+if(m){st.a=m[1];st.br=m[2];st.t=m[3];st.c=m[4]?m[4].split(',').slice(0,3):[];st.d=m[5]}
+$('clrd-br').value=st.br;gal();render();
+})();
+</script>
+</div>
